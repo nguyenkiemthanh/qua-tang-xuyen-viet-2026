@@ -1,0 +1,27 @@
+# Dữ liệu nhạy cảm & xác thực (Không bao giờ đưa lên GitHub)
+.env
+.env.*
+*.pem
+*.key
+cookies*
+*cookie*
+*token*
+*secret*
+*credentials*
+
+# Dữ liệu thô chưa duyệt & hồ sơ thu thập cá nhân
+raw_data/
+raw_originals/
+preview_jpg/
+raw_exports/
+private_notes/
+project_registry.json
+*.har
+
+# Tệp tạm hệ thống & trình duyệt
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.log
+.chrome-automation-profile/

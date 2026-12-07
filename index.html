@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Ấn bản kỷ vật 10 trang lưu giữ chuyến đi Xuyên Việt (30/05 – 14/06/2026, Hà Nội ⇄ Đà Lạt, 3.642 km) của đại gia đình ba thế hệ.">
+  <title>Ký Ức Xuyên Việt 2026 — Gửi Đại Gia Đình Thương Yêu</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23231812'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='34' fill='%23DFB46B'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-theme="family-heritage">
+  <canvas id="bokeh-canvas" class="bokeh-canvas" aria-hidden="true"></canvas>
+
+  <!-- WELCOME OVERLAY — PHONG THƯ GIA ĐÌNH 3D MỞ RA ẤN BẢN KỶ VẬT 10 TRANG -->
+  <div id="welcome-overlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="envelope-backdrop" aria-hidden="true"></div>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="welcome-envelope-stage">
+      <div class="envelope-scene">
+        <div class="silk-envelope" id="silk-envelope">
+          <div class="env-back" aria-hidden="true"></div>
+          <div class="env-letter">
+            <div class="welcome-cameo-ring" id="welcome-cameo-wrap">
+              <img id="welcome-cameo" class="welcome-cameo-img" src="./assets/images/hero-family.webp" alt="Đại gia đình trên đường thông Xuyên Việt 2026">
+            </div>
+            <p id="welcome-eyebrow" class="eyebrow env-eyebrow">Kính tặng Bố Mẹ, gia đình ba anh em và các cháu</p>
+            <h1 id="welcome-title" class="welcome-title">Ký Ức Xuyên Việt 2026</h1>
+            <p id="welcome-subtitle" class="welcome-subtitle">Ấn bản kỷ vật 10 chặng — 16 ngày, 3.642 km gắn kết ba thế hệ từ Hà Nội vào tới Đà Lạt.</p>
+          </div>
+          <div class="env-pocket" aria-hidden="true"></div>
+          <div class="env-flap" aria-hidden="true">
+            <span class="env-wax-seal">✦</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="welcome-cta-stack">
+        <button id="open-gift-btn" class="btn-primary btn-open-gift" type="button">
+          Chạm để mở ấn bản kỷ niệm
+        </button>
+        <p id="welcome-hint" class="welcome-hint">Nhạc nền Piano, Guitar &amp; Dàn Dây sẽ vang lên dịu êm khi mở thư.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER & QUICK-JUMP 10 CHAPTER NAVIGATOR -->
+  <header class="gift-header" id="gift-header">
+    <div class="header-inner">
+      <div class="brand-tag" id="header-occasion">Ký Ức Xuyên Việt 2026</div>
+      <nav class="page-dots" id="page-dots" aria-label="Tiến độ 10 Trang Kỷ Vật">
+        <button type="button" class="dot-btn is-active" data-target-page="1" aria-label="Trang 1: Mở đầu và Bản đồ cung đường" aria-current="step"></button>
+        <button type="button" class="dot-btn" data-target-page="2" aria-label="Trang 2: Chặng I Cửa Tùng - Quảng Trị - Huế"></button>
+        <button type="button" class="dot-btn" data-target-page="3" aria-label="Trang 3: Chặng II Ba Tơ - Măng Đen"></button>
+        <button type="button" class="dot-btn" data-target-page="4" aria-label="Trang 4: Chặng III Kon Tum - Pleiku - Buôn Ma Thuột"></button>
+        <button type="button" class="dot-btn" data-target-page="5" aria-label="Trang 5: Chặng IV Cao nguyên Đà Lạt"></button>
+        <button type="button" class="dot-btn" data-target-page="6" aria-label="Trang 6: Chặng V Biển xanh và Đường về Bắc"></button>
+        <button type="button" class="dot-btn" data-target-page="7" aria-label="Trang 7: Những mái ấm và thế hệ"></button>
+        <button type="button" class="dot-btn" data-target-page="8" aria-label="Trang 8: Thước phim 31 khoảnh khắc"></button>
+        <button type="button" class="dot-btn" data-target-page="9" aria-label="Trang 9: Lời từ trái tim và 3 phong ấn tri ân"></button>
+        <button type="button" class="dot-btn" data-target-page="10" aria-label="Trang 10: Lời hẹn cung đường tiếp theo"></button>
+      </nav>
+      <button type="button" id="chapter-menu-btn" class="chapter-trigger-btn" aria-expanded="false" aria-controls="chapter-drawer" aria-label="Mở mục lục 10 trang">
+        <span id="page-counter" class="page-counter" aria-live="polite">1 / 10</span>
+        <span class="chapter-caret" aria-hidden="true">▾</span>
+      </button>
+    </div>
+
+    <!-- MỤC LỤC NHẢY NHANH 10 CHẶNG -->
+    <div id="chapter-drawer" class="chapter-drawer" hidden>
+      <div class="chapter-drawer-inner">
+        <div class="chapter-drawer-head">
+          <p class="eyebrow">Mục lục ấn bản 10 trang · Chạm để chuyển nhanh</p>
+          <button type="button" id="chapter-drawer-close" class="tool-btn" aria-label="Đóng mục lục">Đóng ✕</button>
+        </div>
+        <div id="chapter-list" class="chapter-grid"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN 10-PAGE HERITAGE STAGE -->
+  <main id="gift-stage" class="gift-stage" tabindex="-1">
+
+    <!-- TRANG 01 — ĐẠI GIA ĐÌNH BA THẾ HỆ & BẢN ĐỒ CUNG ĐƯỜNG CHỮ S TƯƠNG TÁC -->
+    <section class="gift-page is-active" data-page="1" aria-labelledby="page1-name">
+      <div class="editorial-stage">
+        <div class="editorial-hero">
+          <div class="portrait-frame portrait-frame--landscape" id="page1-portrait-wrap">
+            <img id="page1-portrait" class="portrait-img portrait-img--group" src="./assets/images/hero-family.webp" alt="Đại gia đình ba thế hệ đứng bên nhau trên con đường rừng thông">
+            <div id="page1-monogram" class="portrait-monogram" hidden aria-hidden="true">GĐ</div>
+          </div>
+          <div class="hero-copy">
+            <span id="page1-badge" class="pill-badge">30/05 – 14/06/2026 · Hà Nội ⇄ Đà Lạt · 3.642 km</span>
+            <p id="page1-eyebrow" class="eyebrow">Trang 01 · Ấn bản kỷ vật 10 trang</p>
+            <h2 id="page1-name" class="display-title">Đại Gia Đình Thương Yêu</h2>
+            <p id="page1-headline" class="lead-subtitle lead-editorial"></p>
+            <div class="gold-divider" aria-hidden="true"></div>
+            <p id="page1-message" class="body-copy"></p>
+            <div id="page1-stats" class="stats-ribbon" aria-label="Thông số hành trình Xuyên Việt"></div>
+            <p class="hero-cue" aria-hidden="true">Chạm vào <strong>từng chặng trên bản đồ dưới đây</strong>, nút <strong>1 / 10 ▾</strong> ở góc trên hoặc <strong>Tiếp →</strong> để lần giở hành trình</p>
+          </div>
+        </div>
+
+        <!-- BẢN ĐỒ CUNG ĐƯỜNG CHỮ S VIỆT NAM TƯƠNG TÁC (CÓ ĐẦY ĐỦ HOÀNG SA & TRƯỜNG SA) -->
+        <section class="route-atlas-card" id="vietnam-route-card" aria-labelledby="atlas-heading">
+          <header class="atlas-header">
+            <p class="eyebrow">Hải trình đường bộ · Công-tơ-mét 182.311 km → 185.953 km</p>
+            <h3 id="atlas-heading" class="chapter-title">Bản Đồ Cung Đường Xuyên Việt Của Đại Gia Đình</h3>
+            <p class="chapter-subtitle">Chạm trực tiếp vào địa danh trên bản đồ hoặc chọn 1 trong 5 chặng bên cạnh để mở ngay trang ảnh của chặng đó.</p>
+          </header>
+
+          <div class="atlas-layout">
+            <div class="atlas-svg-box">
+              <svg class="vietnam-svg" viewBox="0 0 340 520" role="img" aria-label="Bản đồ cung đường Xuyên Việt từ Hà Nội đến Đà Lạt và quần đảo Hoàng Sa, Trường Sa của Việt Nam">
+                <defs>
+                  <linearGradient id="vnLandGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#EFE4D0" />
+                    <stop offset="100%" stop-color="#DFD2B9" />
+                  </linearGradient>
+                  <linearGradient id="routeGoldGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#B3543A" />
+                    <stop offset="55%" stop-color="#9D6B30" />
+                    <stop offset="100%" stop-color="#355341" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Đường bờ biển & dáng hình chữ S Việt Nam khái quát nghệ thuật -->
+                <path class="vn-silhouette" d="M88,26 L132,20 L166,34 L182,58 L176,86 L154,108 L148,136 L160,172 L184,214 L212,254 L234,296 L242,346 L236,392 L214,428 L178,448 L152,474 L130,486 L116,468 L132,438 L162,416 L184,386 L182,342 L172,298 L156,258 L138,218 L122,174 L112,134 L82,106 L58,82 L64,48 Z" fill="url(#vnLandGrad)" stroke="rgba(157,107,48,0.42)" stroke-width="1.6" />
+
+                <!-- Đảo Phú Quốc & Côn Đảo -->
+                <ellipse cx="100" cy="458" rx="6" ry="9" fill="#E5D7BF" stroke="rgba(157,107,48,0.45)" stroke-width="1" />
+                <circle cx="168" cy="488" r="3.2" fill="#E5D7BF" stroke="rgba(157,107,48,0.45)" stroke-width="1" />
+
+                <!-- Quần đảo Hoàng Sa (Việt Nam) -->
+                <g class="sovereignty-group" aria-label="Quần đảo Hoàng Sa của Việt Nam">
+                  <circle cx="278" cy="214" r="2.8" fill="#9D6B30" />
+                  <circle cx="288" cy="219" r="2.2" fill="#9D6B30" />
+                  <circle cx="272" cy="223" r="2.0" fill="#9D6B30" />
+                  <circle cx="284" cy="227" r="1.8" fill="#9D6B30" />
+                  <text x="280" y="242" text-anchor="middle" class="svg-island-label">QĐ. Hoàng Sa</text>
+                  <text x="280" y="252" text-anchor="middle" class="svg-island-sub">(Việt Nam)</text>
+                </g>
+
+                <!-- Quần đảo Trường Sa (Việt Nam) -->
+                <g class="sovereignty-group" aria-label="Quần đảo Trường Sa của Việt Nam">
+                  <circle cx="282" cy="404" r="2.8" fill="#9D6B30" />
+                  <circle cx="294" cy="410" r="2.2" fill="#9D6B30" />
+                  <circle cx="274" cy="416" r="2.2" fill="#9D6B30" />
+                  <circle cx="288" cy="421" r="2.0" fill="#9D6B30" />
+                  <circle cx="298" cy="398" r="1.8" fill="#9D6B30" />
+                  <text x="284" y="437" text-anchor="middle" class="svg-island-label">QĐ. Trường Sa</text>
+                  <text x="284" y="447" text-anchor="middle" class="svg-island-sub">(Việt Nam)</text>
+                </g>
+
+                <!-- Đường đi chiều vào (Hà Nội -> Miền Trung -> Tây Nguyên -> Đà Lạt) -->
+                <path class="svg-route-path" d="M134,92 C136,126 144,158 164,202 C176,226 192,244 202,272 C194,292 188,314 192,340 C195,358 202,372 208,384" fill="none" stroke="url(#routeGoldGrad)" stroke-width="3.4" stroke-linecap="round" />
+
+                <!-- Đường về ven biển (Đà Lạt -> Vĩnh Hy -> Tuy An -> Hải Vân -> Nghệ An -> Ninh Bình -> Hà Nội) -->
+                <path class="svg-return-path" d="M208,384 C224,386 234,376 232,352 C230,318 220,280 198,244 C176,208 156,168 142,126 C138,112 136,102 134,92" fill="none" stroke="#355341" stroke-width="2.1" stroke-dasharray="5 4" stroke-linecap="round" />
+
+                <!-- Các điểm chạm tương tác trên bản đồ -->
+                <g class="map-pin" data-jump-page="1" tabindex="0" role="button" aria-label="Hà Nội - Điểm xuất phát và về đích">
+                  <circle cx="134" cy="92" r="8" class="pin-halo" />
+                  <circle cx="134" cy="92" r="4.8" class="pin-core pin-core--origin" />
+                  <text x="122" y="88" text-anchor="end" class="svg-pin-label svg-pin-label--strong">Hà Nội</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="6" tabindex="0" role="button" aria-label="Ninh Bình và Nghệ An - Chặng V đường về">
+                  <circle cx="143" cy="136" r="4" class="pin-core pin-core--return" />
+                  <text x="131" y="140" text-anchor="end" class="svg-pin-label">Ninh Bình · Nghệ An</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="2" tabindex="0" role="button" aria-label="Cửa Tùng, Quảng Trị và Cố đô Huế - Mở Trang 2">
+                  <circle cx="176" cy="222" r="8" class="pin-halo" />
+                  <circle cx="176" cy="222" r="4.8" class="pin-core" />
+                  <text x="164" y="220" text-anchor="end" class="svg-pin-label svg-pin-label--strong">Quảng Trị · Huế</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="6" tabindex="0" role="button" aria-label="Hải Vân Quan - Mở Trang 6">
+                  <circle cx="192" cy="244" r="4" class="pin-core pin-core--return" />
+                  <text x="181" y="248" text-anchor="end" class="svg-pin-label">Hải Vân Quan</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="3" tabindex="0" role="button" aria-label="Ba Tơ và Măng Đen - Mở Trang 3">
+                  <circle cx="198" cy="276" r="8" class="pin-halo" />
+                  <circle cx="198" cy="276" r="4.8" class="pin-core" />
+                  <text x="186" y="279" text-anchor="end" class="svg-pin-label svg-pin-label--strong">Ba Tơ · Măng Đen</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="4" tabindex="0" role="button" aria-label="Kon Tum, Pleiku và Buôn Ma Thuột - Mở Trang 4">
+                  <circle cx="191" cy="326" r="8" class="pin-halo" />
+                  <circle cx="191" cy="326" r="4.8" class="pin-core" />
+                  <text x="179" y="329" text-anchor="end" class="svg-pin-label svg-pin-label--strong">Kon Tum · Pleiku · BMT</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="6" tabindex="0" role="button" aria-label="Tuy An và Vịnh Vĩnh Hy - Mở Trang 6">
+                  <circle cx="231" cy="364" r="4.2" class="pin-core pin-core--return" />
+                  <text x="240" y="367" text-anchor="start" class="svg-pin-label">Tuy An · Vĩnh Hy</text>
+                </g>
+
+                <g class="map-pin" data-jump-page="5" tabindex="0" role="button" aria-label="Cao nguyên Đà Lạt - Mở Trang 5">
+                  <circle cx="208" cy="384" r="10" class="pin-halo pin-halo--dest" />
+                  <circle cx="208" cy="384" r="5.6" class="pin-core pin-core--dest" />
+                  <text x="196" y="392" text-anchor="end" class="svg-pin-label svg-pin-label--dest">★ ĐÀ LẠT</text>
+                </g>
+              </svg>
+              <div class="atlas-legend" aria-hidden="true">
+                <span><i class="legend-line legend-line--out"></i> Chiều vào Tây Nguyên – Đà Lạt</span>
+                <span><i class="legend-line legend-line--back"></i> Chiều về cung biển Đông</span>
+              </div>
+            </div>
+
+            <div id="page1-route-stops" class="atlas-stops-list"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- TRANG 02 — CHẶNG I: BÌNH MINH CỬA TÙNG, QUẢNG TRỊ & KINH ĐÔ HUẾ -->
+    <section class="gift-page" data-page="2" aria-labelledby="page2-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page2-eyebrow" class="eyebrow">Trang 02 · Chặng I (30–31/05/2026)</p>
+          <h2 id="page2-title" class="section-title">Bình Minh Cửa Tùng &amp; Dấu Xưa Cố Đô Huế</h2>
+          <p id="page2-route" class="route-pill"></p>
+          <p id="page2-intro" class="section-intro"></p>
+        </header>
+        <blockquote id="page2-note" class="chapter-quote"></blockquote>
+        <div id="page2-gallery" class="memory-gallery"></div>
+      </div>
+    </section>
+
+    <!-- TRANG 03 — CHẶNG II: TƯỢNG ĐÀI BA TƠ & RỪNG THÔNG MĂNG ĐEN -->
+    <section class="gift-page" data-page="3" aria-labelledby="page3-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page3-eyebrow" class="eyebrow">Trang 03 · Chặng II (01–02/06/2026)</p>
+          <h2 id="page3-title" class="section-title">Từ Nắng Ba Tơ Lên Rừng Thông Măng Đen</h2>
+          <p id="page3-route" class="route-pill"></p>
+          <p id="page3-intro" class="section-intro"></p>
+        </header>
+        <blockquote id="page3-note" class="chapter-quote"></blockquote>
+        <div id="page3-gallery" class="memory-gallery"></div>
+      </div>
+    </section>
+
+    <!-- TRANG 04 — CHẶNG III: NHÀ THỜ GỖ KON TUM, BIỂN HỒ PLEIKU & BUÔN MA THUỘT -->
+    <section class="gift-page" data-page="4" aria-labelledby="page4-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page4-eyebrow" class="eyebrow">Trang 04 · Chặng III (02–03/06/2026)</p>
+          <h2 id="page4-title" class="section-title">Trục Đại Ngàn: Kon Tum, Pleiku &amp; Buôn Ma Thuột</h2>
+          <p id="page4-route" class="route-pill"></p>
+          <p id="page4-intro" class="section-intro"></p>
+        </header>
+        <blockquote id="page4-note" class="chapter-quote"></blockquote>
+        <div id="page4-gallery" class="memory-gallery memory-gallery--two"></div>
+      </div>
+    </section>
+
+    <!-- TRANG 05 — CHẶNG IV: ĐIỂM HẸN CAO NGUYÊN ĐÀ LẠT -->
+    <section class="gift-page" data-page="5" aria-labelledby="page5-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page5-eyebrow" class="eyebrow">Trang 05 · Chặng IV — Tâm Điểm Hành Trình (04–05/06/2026)</p>
+          <h2 id="page5-title" class="section-title">Đà Lạt Ngàn Thông &amp; Nụ Cười Của Bố Mẹ</h2>
+          <p id="page5-route" class="route-pill"></p>
+          <p id="page5-intro" class="section-intro"></p>
+        </header>
+        <blockquote id="page5-note" class="chapter-quote"></blockquote>
+
+        <div id="page5-spotlight" class="duo-spread"></div>
+        <div id="page5-gallery" class="memory-gallery"></div>
+      </div>
+    </section>
+
+    <!-- TRANG 06 — CHẶNG V: VỊNH VĨNH HY, ĐÈO HẢI VÂN & ĐƯỜNG VỀ ĐẤT BẮC -->
+    <section class="gift-page" data-page="6" aria-labelledby="page6-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page6-eyebrow" class="eyebrow">Trang 06 · Chặng V (07–14/06/2026)</p>
+          <h2 id="page6-title" class="section-title">Vịnh Biển Ngọc Bích, Hải Vân Quan &amp; Đường Về Đất Bắc</h2>
+          <p id="page6-route" class="route-pill"></p>
+          <p id="page6-intro" class="section-intro"></p>
+        </header>
+        <blockquote id="page6-note" class="chapter-quote"></blockquote>
+        <div id="page6-gallery" class="memory-gallery"></div>
+      </div>
+    </section>
+
+    <!-- TRANG 07 — NHỮNG MÁI ẤM & THẾ HỆ TRONG ĐẠI GIA ĐÌNH -->
+    <section class="gift-page" data-page="7" aria-labelledby="page7-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page7-eyebrow" class="eyebrow">Trang 07 · Góc Trân Trọng Dành Cho Từng Thế Hệ</p>
+          <h2 id="page7-title" class="section-title">Những Mái Ấm Trong Một Đại Gia Đình</h2>
+          <p id="page7-intro" class="section-intro"></p>
+        </header>
+
+        <div id="page7-households" class="households-grid"></div>
+        <p id="page7-expansion-note" class="expansion-banner"></p>
+      </div>
+    </section>
+
+    <!-- TRANG 08 — THƯỚC PHIM TỔNG HỢP 31 KHOẢNH KHẮC (SILKY V3.2 SLIDESHOW) -->
+    <section class="gift-page" data-page="8" aria-labelledby="page8-title" hidden>
+      <div class="editorial-stage">
+        <header class="stage-heading">
+          <p id="page8-eyebrow" class="eyebrow">Trang 08 · Rạp Chiếu Ký Ức Gia Đình</p>
+          <h2 id="page8-title" class="section-title">Thước Phim Tổng Hợp 31 Khoảnh Khắc</h2>
+          <p id="page8-intro" class="section-intro"></p>
+        </header>
+
+        <div id="slideshow-filters" class="filter-bar" role="tablist" aria-label="Lọc ảnh trình chiếu theo vùng đất"></div>
+
+        <div id="memory-slideshow" class="slideshow-theater" aria-label="Trình chiếu thước phim kỷ niệm Xuyên Việt">
+          <div class="slideshow-matte">
+            <img id="slideshow-img-a" class="slideshow-layer is-visible" src="./assets/images/cuatung-brothers.webp" alt="Khoảnh khắc Xuyên Việt 2026">
+            <img id="slideshow-img-b" class="slideshow-layer" src="" alt="" aria-hidden="true">
+          </div>
+          <p id="slideshow-caption" class="slideshow-caption"></p>
+          <div class="slideshow-controls">
+            <button id="slideshow-prev" class="tool-btn slide-ctl-btn" type="button" aria-label="Ảnh trình chiếu trước">‹ Trước</button>
+            <button id="slideshow-toggle" class="tool-btn slide-ctl-btn" type="button" aria-pressed="true">Tạm dừng</button>
+            <span id="slideshow-counter" class="slideshow-counter">1 / 31</span>
+            <button id="slideshow-next" class="tool-btn slide-ctl-btn" type="button" aria-label="Ảnh trình chiếu tiếp theo">Sau ›</button>
+          </div>
+
+          <div id="slideshow-filmstrip" class="filmstrip-rail" aria-label="Danh sách thu nhỏ các khung hình"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 09 — LỜI TỪ TRÁI TIM & BA PHONG ẤN SÁP TRI ÂN RIÊNG -->
+    <section class="gift-page" data-page="9" aria-labelledby="page9-title" hidden>
+      <div class="editorial-stage editorial-letter-stage">
+        <article class="letter-card letter-card--stationery">
+          <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+          <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+          <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+          <span class="corner-ornament corner-br" aria-hidden="true"></span>
+          <div class="wax-seal-crest" aria-hidden="true">✦</div>
+          <p id="page9-eyebrow" class="eyebrow">Trang 09 · Lời từ trái tim</p>
+          <h2 id="page9-title" class="section-title">Gửi Bố Mẹ &amp; Toàn Thể Đại Gia Đình</h2>
+
+          <figure id="page9-keepsake-wrap" class="letter-keepsake" hidden>
+            <img id="page9-keepsake" src="" alt="Bố Mẹ cùng ba người con trai bên hồ rừng thông Đà Lạt" loading="lazy">
+            <figcaption id="page9-keepsake-caption"></figcaption>
+          </figure>
+
+          <p id="page9-salutation" class="letter-salutation"></p>
+          <div id="page9-paragraphs" class="letter-body"></div>
+          <p id="page9-signature" class="letter-signature" hidden></p>
+
+          <div class="tribute-seals-zone" id="tribute-seals-zone">
+            <p id="page9-tribute-intro" class="tribute-intro"></p>
+            <div id="tribute-seals-buttons" class="tribute-seal-row"></div>
+            <div id="tribute-seal-card" class="secret-postscript tribute-reveal-box" hidden>
+              <h3 id="tribute-seal-heading" class="tribute-reveal-heading"></h3>
+              <p id="tribute-seal-message"></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRANG 10 — LỜI HẸN TƯƠNG LAI & LA BÀN HẸN ƯỚC CUNG ĐƯỜNG TIẾP THEO -->
+    <section class="gift-page" data-page="10" aria-labelledby="page10-title" hidden>
+      <div class="editorial-stage page-closing">
+        <p id="page10-eyebrow" class="eyebrow">Trang 10 · Lời hẹn tương lai &amp; động lực lên đường</p>
+        <h2 id="page10-title" class="section-title">Hẹn Những Mùa Xuyên Việt Tiếp Theo</h2>
+
+        <div id="page10-visual-wrap" class="closing-visual closing-visual--landscape" hidden>
+          <img id="page10-visual" src="" alt="Đại gia đình trước Ga Đà Lạt" loading="lazy">
+        </div>
+
+        <p id="page10-wish" class="closing-wish"></p>
+        <p id="page10-note" class="closing-note"></p>
+
+        <!-- LA BÀN HẸN ƯỚC CUNG ĐƯỜNG TIẾP THEO -->
+        <section class="next-planner-card" id="next-journey-planner" aria-labelledby="planner-heading">
+          <p class="eyebrow">Truyền thống du hành 3 thế hệ · Mỗi năm một chân trời mới</p>
+          <h3 id="planner-heading" class="chapter-title">La Bàn Hẹn Ước — Cung Đường Tiếp Theo Của Đại Gia Đình</h3>
+          <p id="planner-subheading" class="chapter-subtitle"></p>
+
+          <div id="next-trips-grid" class="next-trips-grid"></div>
+
+          <div id="next-trip-pledge" class="pledge-certificate" hidden>
+            <div class="pledge-seal-badge" aria-hidden="true">✦ DẤU ẤN HẸN ƯỚC ĐẠI GIA ĐÌNH ✦</div>
+            <h4 id="pledge-title" class="pledge-title"></h4>
+            <p id="pledge-route" class="pledge-route"></p>
+            <p id="pledge-vision" class="pledge-vision"></p>
+            <p class="pledge-motto">“Còn sức khỏe của Bố Mẹ, còn sự đồng lòng của ba anh em — đại gia đình mình còn nắm tay nhau đi khắp dải đất hình chữ S!”</p>
+            <button type="button" id="copy-pledge-btn" class="btn-secondary btn-copy-pledge">
+              Sao chép lời hẹn gửi nhóm Zalo gia đình
+            </button>
+          </div>
+        </section>
+
+        <div class="closing-actions">
+          <button id="replay-gift-btn" class="btn-secondary" type="button">Xem lại từ Trang 1</button>
+          <button id="closing-audio-btn" class="btn-secondary" type="button" hidden>Bật / Tắt âm nhạc</button>
+          <a id="fb-connect-btn" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            Kết nối Facebook
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PERSISTENT BOTTOM NAVIGATION & ACCESSIBILITY TOOLBAR -->
+  <footer class="gift-toolbar" aria-label="Điều khiển điều hướng và hiển thị">
+    <div class="toolbar-group toolbar-a11y">
+      <button id="font-dec" class="tool-btn" type="button" aria-label="Giảm cỡ chữ">A-</button>
+      <button id="font-inc" class="tool-btn" type="button" aria-label="Tăng cỡ chữ">A+</button>
+    </div>
+
+    <div class="toolbar-group toolbar-nav">
+      <button id="prev-page" class="nav-btn" type="button" aria-label="Trang trước">← Trước</button>
+      <button id="next-page" class="nav-btn nav-btn-next" type="button" aria-label="Trang tiếp theo">Tiếp →</button>
+    </div>
+
+    <div class="toolbar-group toolbar-audio">
+      <button id="audio-toggle" class="tool-btn" type="button" aria-label="Bật hoặc tắt âm thanh" aria-pressed="false">
+        ♪ Tắt
+      </button>
+      <label class="sr-only" for="audio-volume">Âm lượng nhạc nền</label>
+      <input id="audio-volume" class="volume-slider" type="range" min="0" max="100" value="32" aria-label="Âm lượng nhạc nền">
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX FOR GALLERY IMAGES -->
+  <div id="media-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng lớn" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Đóng ảnh">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>
+  <audio id="bg-music" preload="none" loop></audio>
+  <script src="./js/app.js"></script>
+</body>
+</html>

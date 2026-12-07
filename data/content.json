@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "projectId": "xuyen-viet-2026",
+    "version": "2.0",
+    "recipientName": "Đại Gia Đình Thương Yêu",
+    "senderName": "Kiêm Thành & Gia đình",
+    "relationship": "Đại gia đình 3 thế hệ (Bố Mẹ, gia đình anh Thành và gia đình 2 em trai)",
+    "occasion": "Ký Ức Xuyên Việt 2026",
+    "anniversaryDate": "30/05 – 14/06/2026 · Hà Nội ⇄ Đà Lạt · 3.642 km",
+    "style": "family-heritage",
+    "facebookUrl": "",
+    "facebookVerified": false,
+    "verificationNote": "Ấn bản 10 trang V2.0 dựa hoàn toàn trên yêu cầu của anh Kiêm Thành và 31 bức ảnh thuần gia đình xác thực từ album Google Photos 2026.06 - Xuyên Việt (Miền Trung & Tây Nguyên), đồng bộ màu ấm di sản và xóa 100% metadata EXIF/GPS."
+  },
+  "welcome": {
+    "eyebrow": "Kính tặng Bố Mẹ, gia đình ba anh em và các cháu",
+    "title": "Ký Ức Xuyên Việt 2026",
+    "subtitle": "Ấn bản kỷ vật 10 chặng — 16 ngày, 3.642 km gắn kết ba thế hệ từ Hà Nội vào tới Đà Lạt.",
+    "buttonLabel": "Chạm để mở ấn bản kỷ niệm"
+  },
+  "audio": {
+    "enabled": true,
+    "src": "./assets/audio/family-journey.mp3",
+    "title": "Khúc Hát Nẻo Đường Quê Hương (Piano, Guitar & Strings Nguyên Bản)",
+    "licenseNote": "Bản hòa âm Piano, Guitar dây nilon và Dàn dây sáng tác nguyên bản riêng cho kỷ niệm đại gia đình.",
+    "defaultVolume": 0.32
+  },
+  "chapters": [
+    {
+      "page": 1,
+      "code": "01",
+      "shortTitle": "Mở Đầu & Bản Đồ",
+      "subtitle": "Chân dung 3 thế hệ & cung đường chữ S 3.642 km"
+    },
+    {
+      "page": 2,
+      "code": "02",
+      "shortTitle": "Chặng I · Cửa Tùng – Huế",
+      "subtitle": "30–31/05 · Bình minh Quảng Trị & Kinh đô Huế"
+    },
+    {
+      "page": 3,
+      "code": "03",
+      "shortTitle": "Chặng II · Ba Tơ – Măng Đen",
+      "subtitle": "01–02/06 · Thác Pa Sỹ & sương sớm rừng thông"
+    },
+    {
+      "page": 4,
+      "code": "04",
+      "shortTitle": "Chặng III · Tây Nguyên",
+      "subtitle": "02–03/06 · Kon Tum, Biển Hồ Pleiku & Buôn Ma Thuột"
+    },
+    {
+      "page": 5,
+      "code": "05",
+      "shortTitle": "Chặng IV · Cao Nguyên Đà Lạt",
+      "subtitle": "04–05/06 · Làng Cù Lần, Ga Đà Lạt & Dinh III"
+    },
+    {
+      "page": 6,
+      "code": "06",
+      "shortTitle": "Chặng V · Biển Xanh Về Bắc",
+      "subtitle": "07–14/06 · Vĩnh Hy, Hải Vân, Nghệ An & Ninh Bình"
+    },
+    {
+      "page": 7,
+      "code": "07",
+      "shortTitle": "Mái Ấm & Thế Hệ",
+      "subtitle": "Ông Bà Nội, tổ ấm nhỏ, tình anh em & đàn cháu"
+    },
+    {
+      "page": 8,
+      "code": "08",
+      "shortTitle": "Thước Phim 31 Khoảnh Khắc",
+      "subtitle": "Trình chiếu tự động trọn vẹn 16 ngày hành trình"
+    },
+    {
+      "page": 9,
+      "code": "09",
+      "shortTitle": "Lời Từ Trái Tim",
+      "subtitle": "Tâm thư gia đình & 3 phong ấn sáp tri ân riêng"
+    },
+    {
+      "page": 10,
+      "code": "10",
+      "shortTitle": "Lời Hẹn Cung Đường Mới",
+      "subtitle": "La bàn hẹn ước chuyến đi tiếp theo của đại gia đình"
+    }
+  ],
+  "pages": {
+    "page1": {
+      "portraitSrc": "./assets/images/hero-family.webp",
+      "portraitAlt": "Đại gia đình ba thế hệ đứng bên nhau trên con đường rợp bóng thông",
+      "headline": "Ba nghìn sáu trăm bốn mươi hai cây số dệt nên ký ức vô giá của ba thế hệ",
+      "openingMessage": "Từ 05h43 sáng 30/05/2026 khi bánh xe lăn khỏi Hà Nội (công-tơ-mét 182.311 km) cho tới ngày trở về bình an (185.953 km), mười sáu ngày đi dọc dải đất Miền Trung và Tây Nguyên vào tận Đà Lạt đã trở thành món quà quý giá nhất: Bố Mẹ mạnh khỏe mỉm cười, ba gia đình anh em đồng lòng sát cánh và đàn cháu nhỏ lớn lên trong tình thân ấm áp.",
+      "stats": [
+        {
+          "value": "16 Ngày",
+          "label": "30/05 – 14/06/2026"
+        },
+        {
+          "value": "3.642 Km",
+          "label": "Hà Nội ⇄ Đà Lạt"
+        },
+        {
+          "value": "3 Thế Hệ",
+          "label": "Ông Bà · Cha Mẹ · Con Cháu"
+        },
+        {
+          "value": "31 Khung Hình",
+          "label": "Lưu giữ theo 5 chặng"
+        }
+      ],
+      "routeStops": [
+        {
+          "targetPage": 2,
+          "badge": "Chặng I · 30–31/05",
+          "name": "Hà Nội → Cửa Tùng → Thành Cổ Quảng Trị → Cố Đô Huế",
+          "detail": "Đón bình minh đầu tiên bên biển Cửa Tùng, dạo Cầu Hoàng Diệu và sum vầy trước Ngọ Môn, Kỳ Đài Huế."
+        },
+        {
+          "targetPage": 3,
+          "badge": "Chặng II · 01–02/06",
+          "name": "Ba Tơ (Quảng Ngãi) → Thác Pa Sỹ → Rừng thông Măng Đen",
+          "detail": "Vượt đèo Quốc Lộ 24 lên đại ngàn se lạnh, ngắm thác trắng xóa và đón sương mù lúc 5h40 sáng."
+        },
+        {
+          "targetPage": 4,
+          "badge": "Chặng III · 02–03/06",
+          "name": "Nhà Thờ Gỗ Kon Tum → Biển Hồ Pleiku → Buôn Ma Thuột",
+          "detail": "Đi dọc trục đại ngàn Tây Nguyên từ thánh đường gỗ trăm năm đến mặt hồ xanh Gia Lai và thủ phủ cà phê."
+        },
+        {
+          "targetPage": 5,
+          "badge": "Chặng IV · 04–05/06",
+          "name": "Điểm Hẹn Cao Nguyên Đà Lạt — Làng Cù Lần, Ga Đà Lạt & Dinh III",
+          "detail": "Trái tim chuyến đi: nơi Bố Mẹ thong thả dạo bước dưới rừng thông và đại gia đình hội ngộ đông đủ nhất."
+        },
+        {
+          "targetPage": 6,
+          "badge": "Chặng V · 07–14/06",
+          "name": "Vịnh Vĩnh Hy → Tuy An → Hải Vân Quan → Nghệ An → Ninh Bình → Hà Nội",
+          "detail": "Xuôi ra Bắc theo cung đường biển xanh ngọc, vượt đèo Hải Vân và ghé non nước Hoa Lư trước khi về nhà."
+        }
+      ]
+    },
+    "page2": {
+      "eyebrow": "Trang 02 · Chặng I (30–31/05/2026)",
+      "title": "Bình Minh Cửa Tùng & Dấu Xưa Cố Đô Huế",
+      "routeMeta": "Hà Nội → Quốc Lộ 9D Cửa Tùng → Cầu Hoàng Diệu Quảng Trị → Đại Nội Huế",
+      "intro": "Sau ngày đầu tiên vượt chặng đường dài từ Hà Nội vào miền Trung, buổi sáng 31/05 mở ra bằng ánh bình minh trong trẻo trên bãi biển Cửa Tùng, tiếp nối bằng những bước chân trầm mặc nơi hào thành Quảng Trị và bức ảnh đại gia đình ba thế hệ rạng rỡ dưới bóng cờ Tổ quốc tại Kinh thành Huế.",
+      "storyNote": "Khoảnh khắc đáng nhớ nhất chặng mở màn: từ Ông Bà Nội tuổi cao vẫn sải bước khỏe khoắn giữa nắng hè xứ Huế cho đến các cháu nhỏ háo hức đứng sát bên nhau trước lầu Ngọ Môn cổ kính.",
+      "photos": [
+        {
+          "src": "./assets/images/cuatung-brothers.webp",
+          "tag": "06:04 · 31/05 · Biển Cửa Tùng",
+          "alt": "Hai anh em trai đón nắng bình minh sớm bên bờ biển Cửa Tùng Quảng Trị",
+          "caption": "06:04 sáng tại biển Cửa Tùng (Quảng Trị) — Hai anh em dậy sớm đón nắng mai ngày đầu hành trình."
+        },
+        {
+          "src": "./assets/images/quangtri-citadel.webp",
+          "tag": "09:07 · 31/05 · Quảng Trị",
+          "alt": "Đại gia đình trên Cầu Hoàng Diệu dẫn vào cổng thành cổ Quảng Trị",
+          "caption": "Cầu Hoàng Diệu (Quảng Trị) — Đại gia đình bên dòng hào sen và rặng dừa xanh mát."
+        },
+        {
+          "src": "./assets/images/stop-hue.webp",
+          "tag": "09:03 · 31/05 · Ba thế hệ",
+          "alt": "Ông Nội cùng ba người con trai và hai cháu trai trước hào thành cổ kính",
+          "caption": "Ba thế hệ phái nam trong gia đình: Ông Nội, ba người con trai và các cháu trai sát cánh bên nhau."
+        },
+        {
+          "src": "./assets/images/hue-ngomon.webp",
+          "tag": "11:03 · 31/05 · Ngọ Môn Huế",
+          "alt": "Đại gia đình ba thế hệ đông đủ trước lầu Ngọ Môn Đại Nội Huế",
+          "caption": "Trước lầu Ngọ Môn Đại Nội Huế — Khung hình hội tụ đông đủ ba thế hệ giữa di sản cố đô."
+        },
+        {
+          "src": "./assets/images/hue-kydai.webp",
+          "tag": "11:06 · 31/05 · Kỳ Đài Huế",
+          "alt": "Đại gia đình đứng dưới chân Kỳ Đài Huế với lá cờ đỏ sao vàng tung bay",
+          "caption": "Dưới chân Kỳ Đài Huế — Cả nhà thả tim rạng rỡ dưới lá cờ Tổ quốc tung bay giữa trời xanh."
+        }
+      ]
+    },
+    "page3": {
+      "eyebrow": "Trang 03 · Chặng II (01–02/06/2026)",
+      "title": "Từ Nắng Ba Tơ Lên Rừng Thông Măng Đen",
+      "routeMeta": "Quảng Ngãi (Tượng đài Ba Tơ) → Đèo Quốc Lộ 24 → Thác Pa Sỹ → Thị trấn Măng Đen",
+      "intro": "Rời dải đồng bằng ven biển, đoàn xe gia đình rẽ lên Quốc Lộ 24 uốn lượn để chạm vào khí trời mát lạnh của đại ngàn Măng Đen — nơi có tiếng nước Thác Pa Sỹ reo vang, những hàng thông thẳng tắp hai bên đường và buổi sớm tinh mơ sương giăng trắng lối.",
+      "storyNote": "Giữa cung đường rừng thông vắng lặng chiều 01/06 và buổi sớm 05h40 ngày 02/06, ai cũng cảm nhận nhịp sống chậm lại để nhường chỗ cho sự bình yên bên người thân.",
+      "photos": [
+        {
+          "src": "./assets/images/stop-bato.webp",
+          "tag": "01/06 · Ba Tơ, Quảng Ngãi",
+          "alt": "Đại gia đình chụp ảnh trên bậc thềm Tượng đài Khởi nghĩa Ba Tơ",
+          "caption": "Tượng đài Khởi nghĩa Ba Tơ — Điểm dừng lịch sử ngập nắng trước khi cả đoàn vượt đèo lên cao nguyên."
+        },
+        {
+          "src": "./assets/images/mangden-pasy.webp",
+          "tag": "15:31 · 01/06 · Thác Pa Sỹ",
+          "alt": "Đại gia đình quây quần trước dòng thác Pa Sỹ trắng xóa tại Măng Đen",
+          "caption": "Thác Pa Sỹ (Măng Đen) — Nụ cười tươi tắn của Bà, các mẹ và đàn cháu trước dòng thác trắng xóa."
+        },
+        {
+          "src": "./assets/images/mangden-fatherson.webp",
+          "tag": "16:32 · 01/06 · Quốc Lộ 24",
+          "alt": "Hai cha con đứng cạnh nhau trên cung đường thông Quốc Lộ 24 Măng Đen",
+          "caption": "Quốc Lộ 24 xuyên rừng thông — Khoảnh khắc ấm áp, giản dị của Bố và con trai cả giữa đại ngàn."
+        },
+        {
+          "src": "./assets/images/mangden-table.webp",
+          "tag": "17:16 · 01/06 · Chiều Măng Đen",
+          "alt": "Đại gia đình ngồi quây quần quanh dãy bàn gỗ dưới tán thông xanh Măng Đen",
+          "caption": "Chiều muộn ở Măng Đen — Cả đại gia đình quây quần chuyện trò bên bàn gỗ dưới tán thông mát rượi."
+        },
+        {
+          "src": "./assets/images/brothers-mist.webp",
+          "tag": "05:40 · 02/06 · Sương sớm QL24",
+          "alt": "Ba anh em trai đi bộ thể dục giữa màn sương mù dày trên Quốc Lộ 24",
+          "caption": "05:40 sáng trên Quốc Lộ 24 — Ba anh em trai giữ thói quen dậy sớm dạo bộ giữa làn sương mù Măng Đen."
+        }
+      ]
+    },
+    "page4": {
+      "eyebrow": "Trang 04 · Chặng III (02–03/06/2026)",
+      "title": "Trục Đại Ngàn: Kon Tum, Pleiku & Buôn Ma Thuột",
+      "routeMeta": "Nhà Thờ Gỗ Kon Tum → Biển Hồ T'Nưng (Pleiku) → Bảo Tàng Thế Giới Cà Phê (Đắk Lắk)",
+      "intro": "Hành trình xuôi dọc quốc lộ Tây Nguyên đưa các con, các cháu đi qua ba biểu tượng văn hóa đặc sắc nhất của vùng đất bazan: vẻ trầm mặc hơn một thế kỷ của Nhà Thờ Gỗ Kon Tum, sắc nước xanh ngọc của Biển Hồ Pleiku và những vòm mái nhà dài hiện đại tại Buôn Ma Thuột.",
+      "storyNote": "Mỗi điểm dừng là một bài học sống động về thiên nhiên và văn hóa Việt Nam mà đàn cháu nhỏ được tận mắt khám phá cùng Ông Bà và bố mẹ.",
+      "photos": [
+        {
+          "src": "./assets/images/kontum-cathedral.webp",
+          "tag": "09:03 · 02/06 · Nhà Thờ Gỗ Kon Tum",
+          "alt": "Đại gia đình đứng trên bậc thềm trước mặt tiền Nhà Thờ Gỗ Kon Tum cổ kính",
+          "caption": "Nhà Thờ Chính Tòa (Nhà Thờ Gỗ) Kon Tum — Đại gia đình trước kiệt tác kiến trúc gỗ hơn trăm năm tuổi."
+        },
+        {
+          "src": "./assets/images/stop-pleiku.webp",
+          "tag": "10:36 · 02/06 · Biển Hồ Pleiku",
+          "alt": "Đại gia đình ba thế hệ đứng bên lan can đá trước mặt nước Biển Hồ Pleiku",
+          "caption": "Biển Hồ Pleiku (Gia Lai) — Đại gia đình đón gió cao nguyên bên mặt hồ miệng núi lửa mênh mông."
+        },
+        {
+          "src": "./assets/images/pleiku-nuclear.webp",
+          "tag": "10:26 · 02/06 · Tổ ấm nhỏ",
+          "alt": "Gia đình nhỏ 6 người của anh Thành và chị Minh Trang cùng bốn con bên Biển Hồ Pleiku",
+          "caption": "Bên Biển Hồ Pleiku — Tổ ấm nhỏ 6 thành viên của anh cả giữa nắng gió trong lành phố núi."
+        },
+        {
+          "src": "./assets/images/bmt-coffee.webp",
+          "tag": "08:21 · 03/06 · Buôn Ma Thuột",
+          "alt": "Đại gia đình trước mái vòm kiến trúc nhà dài Bảo Tàng Thế Giới Cà Phê",
+          "caption": "Bảo Tàng Thế Giới Cà Phê (Buôn Ma Thuột) — Sáng nắng vàng rực rỡ trên thủ phủ cà phê Đắk Lắk."
+        }
+      ]
+    },
+    "page5": {
+      "eyebrow": "Trang 05 · Chặng IV — Tâm Điểm Hành Trình (04–05/06/2026)",
+      "title": "Đà Lạt Ngàn Thông & Nụ Cười Của Bố Mẹ",
+      "routeMeta": "Làng Cù Lần (Lang Biang) → Nhà Rông Tây Nguyên → Ga Đà Lạt → Dinh III Bảo Đại",
+      "intro": "Đà Lạt — đích đến phương Nam xa nhất của chuyến Xuyên Việt — đón cả đại gia đình bằng tiết trời dịu mát, thảm cỏ xanh mướt dưới chân Lang Biang và những khung hình đắt giá nhất của Bố Mẹ bên con cháu.",
+      "storyNote": "Nhìn Bố Mẹ khoác áo ấm thong thả bước trên bậc đá rừng thông, đứng giữa ba người con trai trưởng thành và mỉm cười giữa đàn cháu nhỏ, mọi dặm đường xa đều trở nên trọn vẹn ý nghĩa.",
+      "spotlightPhotos": [
+        {
+          "src": "./assets/images/parents-pine.webp",
+          "alt": "Bố Mẹ sánh bước trên bậc đá giữa rừng thông Làng Cù Lần Đà Lạt",
+          "caption": "04/06 · Làng Cù Lần — Khoảnh khắc bình yên vô giá của Bố Mẹ dưới tán thông xanh Đà Lạt."
+        },
+        {
+          "src": "./assets/images/parents-sons.webp",
+          "alt": "Bố Mẹ đứng giữa vòng tay ba người con trai bên hồ xanh Làng Cù Lần",
+          "caption": "04/06 · Làng Cù Lần — Bố Mẹ rạng rỡ bên trọn vẹn ba người con trai giữa núi rừng cao nguyên."
+        }
+      ],
+      "photos": [
+        {
+          "src": "./assets/images/parents-bridge.webp",
+          "tag": "10:35 · 04/06 · Cầu treo gỗ",
+          "alt": "Bố Mẹ và con trai cả trước nhịp cầu treo gỗ tại Làng Cù Lần",
+          "caption": "Trước nhịp cầu treo gỗ Làng Cù Lần — Nụ cười hiền hậu của Bố Mẹ trong buổi sáng se lạnh."
+        },
+        {
+          "src": "./assets/images/dalat-family-lake.webp",
+          "tag": "10:58 · 04/06 · Hồ Làng Cù Lần",
+          "alt": "Đại gia đình 16 người đông đủ bên mặt hồ xanh Làng Cù Lần Đà Lạt",
+          "caption": "Bên mặt hồ ngọc bích Làng Cù Lần — Khung hình sum họp ấm áp của cả đại gia đình."
+        },
+        {
+          "src": "./assets/images/dalat-lawn.webp",
+          "tag": "11:01 · 04/06 · Thảm cỏ Lang Biang",
+          "alt": "Đại gia đình ba thế hệ đứng trên đồi cỏ xanh trước những nếp nhà gỗ Làng Cù Lần",
+          "caption": "Đồi cỏ xanh dưới chân Lang Biang — Ba thế hệ hội tụ rạng rỡ giữa khung cảnh thung lũng thơ mộng."
+        },
+        {
+          "src": "./assets/images/dalat-ronghouse.webp",
+          "tag": "11:32 · 04/06 · Nhà Rông Tây Nguyên",
+          "alt": "Các thành viên và các cháu trải nghiệm bắn cung trước nhà rông Làng Cù Lần",
+          "caption": "Sân Nhà Rông Làng Cù Lần — Các bố và đàn cháu hào hứng thử tài giương cung giữa núi rừng."
+        },
+        {
+          "src": "./assets/images/dalat-station.webp",
+          "tag": "09:31 · 05/06 · Ga Đà Lạt",
+          "alt": "Đại gia đình ba thế hệ trước ba mái nhọn cổ kính của Ga Đà Lạt",
+          "caption": "Ga Đà Lạt cổ kính — Biểu tượng kiến trúc hơn 90 năm tuổi lưu dấu nụ cười đại gia đình."
+        },
+        {
+          "src": "./assets/images/dalat-dinh3.webp",
+          "tag": "14:10 · 05/06 · Dinh III Bảo Đại",
+          "alt": "Không gian phòng làm việc lịch sử bên trong Dinh III Bảo Đại tại Đà Lạt",
+          "caption": "Dinh III Bảo Đại — Ghé thăm không gian lịch sử trầm mặc trên đồi thông Xuân Hương, Đà Lạt."
+        }
+      ]
+    },
+    "page6": {
+      "eyebrow": "Trang 06 · Chặng V (07–14/06/2026)",
+      "title": "Vịnh Biển Ngọc Bích, Hải Vân Quan & Đường Về Đất Bắc",
+      "routeMeta": "Vịnh Vĩnh Hy → Tuy An Đông → Đèo Hải Vân → Quỳnh Bảng (Nghệ An) → Hoa Lư (Ninh Bình) → Hà Nội",
+      "intro": "Tạm biệt sương thông Đà Lạt, hành trình trở ra Bắc mở ra dải bờ biển miền Trung rực nắng từ Vịnh Vĩnh Hy xanh biếc, ghé Tuy An Đông, chinh phục đỉnh đèo Hải Vân mây phủ, dừng chân nơi biển Quỳnh Bảng rồi xuôi thuyền giữa non nước Ninh Bình trước khi cán đích Hà Nội an toàn tuyệt đối.",
+      "storyNote": "Đồng hồ xe chạm mốc 185.953 km khi về tới Hà Nội — khép lại 3.642 km không chỉ bằng những con số, mà bằng cảm giác bình an và gắn bó sâu sắc hơn bao giờ hết.",
+      "photos": [
+        {
+          "src": "./assets/images/return-vinhhy.webp",
+          "tag": "10:29 · 07/06 · Vịnh Vĩnh Hy",
+          "alt": "Hai bố con lướt mô tô nước trên mặt biển xanh biếc Vịnh Vĩnh Hy",
+          "caption": "Vịnh Vĩnh Hy (Ninh Thuận) — Trải nghiệm cưỡi sóng sảng khoái giữa một trong bốn vịnh biển đẹp nhất Việt Nam."
+        },
+        {
+          "src": "./assets/images/return-tuyan.webp",
+          "tag": "13:19 · 08/06 · Tuy An Đông",
+          "alt": "Các anh em và các chị em dâu cười tươi bên hiên biển Tuy An Đông",
+          "caption": "Tuy An Đông — Phút nghỉ trưa rộn rã tiếng cười trên cung đường duyên hải Nam Trung Bộ."
+        },
+        {
+          "src": "./assets/images/return-haivan-family.webp",
+          "tag": "09:01 · 10/06 · Hải Vân Quan",
+          "alt": "Gia đình nhỏ 6 người của anh Thành trước cổng đá Hải Vân Quan",
+          "caption": "Đỉnh Hải Vân Quan — Gia đình nhỏ 6 thành viên dang tay đón gió trước Thiên hạ đệ nhất hùng quan."
+        },
+        {
+          "src": "./assets/images/return-haivan.webp",
+          "tag": "09:10 · 10/06 · Đèo Hải Vân",
+          "alt": "Hai bố con đứng trước bức tường đá cổ Hải Vân Quan",
+          "caption": "Cổng thành đá Hải Vân Quan — Dấu ấn của cha và hai con trai trên đỉnh đèo nối hai miền."
+        },
+        {
+          "src": "./assets/images/return-nghean.webp",
+          "tag": "09:18 · 12/06 · Quỳnh Bảng, Nghệ An",
+          "alt": "Bà Nội cùng các con và các cháu trong khuôn viên xanh mát tại Quỳnh Bảng Nghệ An",
+          "caption": "Quỳnh Bảng (Nghệ An) — Quây quần ấm áp bên Bà Nội trên chặng đường tiến về miền Bắc."
+        },
+        {
+          "src": "./assets/images/return-ninhbinh-boat.webp",
+          "tag": "16:55 · 12/06 · Non nước Hoa Lư",
+          "alt": "Mũi thuyền lướt nhẹ trên mặt hồ xanh phẳng lặng dưới chân núi đá vôi Thung Nham Ninh Bình",
+          "caption": "Thung Nham, Nam Hoa Lư (Ninh Bình) — Chuyến đò chiều êm ả giữa non xanh nước biếc cố đô."
+        },
+        {
+          "src": "./assets/images/return-hoalu-night.webp",
+          "tag": "18:35 · 12/06 · Phố Cổ Hoa Lư",
+          "alt": "Gia đình nhỏ 6 người bên dòng sông lung linh ánh đèn lồng Phố Cổ Hoa Lư Ninh Bình",
+          "caption": "Phố Cổ Hoa Lư khi lên đèn — Nụ cười viên mãn khép lại chặng cuối trước ngày trở về Hà Nội."
+        }
+      ]
+    },
+    "page7": {
+      "eyebrow": "Trang 07 · Góc Trân Trọng Dành Cho Từng Thế Hệ",
+      "title": "Những Mái Ấm Trong Một Đại Gia Đình",
+      "intro": "Đại gia đình lớn vững chãi như cây đại thụ nhờ có cội rễ từ Bố Mẹ, sự đồng lòng của ba anh em trai, bàn tay vun vén dịu dàng của ba nàng dâu và tiếng cười trong trẻo của thế hệ các con, các cháu.",
+      "expansionNote": "Khung lưu niệm mở: Album này luôn dành sẵn vị trí trang trọng để ghép bổ sung thêm những bức ảnh chụp riêng từng tổ ấm của hai chú từ máy cá nhân, để cuốn kỷ yếu đại gia đình ngày càng đầy đặn.",
+      "households": [
+        {
+          "badge": "Cội Nguồn & Phúc Phần",
+          "title": "Ông Bà Nội — Điểm Tựa Bình Yên Của Con Cháu",
+          "mainSrc": "./assets/images/parents-pine.webp",
+          "mainAlt": "Bố Mẹ dạo bước bên nhau dưới hàng thông xanh Đà Lạt",
+          "subSrc": "./assets/images/parents-sons.webp",
+          "subAlt": "Bố Mẹ đứng giữa ba người con trai tại Làng Cù Lần",
+          "description": "Đi qua hơn ba nghìn cây số đèo cao nắng gió, điều làm các con hạnh phúc nhất là thấy Bố Mẹ luôn giữ nụ cười hiền hậu, bước chân dẻo dai và ánh mắt an vui khi nhìn con cháu quây quần."
+        },
+        {
+          "badge": "Tổ Ấm Anh Cả",
+          "title": "Gia Đình Anh Kiêm Thành, Chị Minh Trang & Bốn Con",
+          "mainSrc": "./assets/images/return-haivan-family.webp",
+          "mainAlt": "Gia đình anh Kiêm Thành, chị Minh Trang và bốn con tại Hải Vân Quan",
+          "subSrc": "./assets/images/return-hoalu-night.webp",
+          "subAlt": "Gia đình anh Thành cùng bốn con bên sông Hoa Lư Ninh Bình buổi tối",
+          "description": "Sáu thành viên nhỏ đồng hành không rời từ bờ Biển Hồ Pleiku xanh ngắt, vượt đỉnh Hải Vân Quan lộng gió cho tới buổi tối lung linh ánh đèn bên dòng sông Phố Cổ Hoa Lư."
+        },
+        {
+          "badge": "Nghĩa Tình Huynh Đệ",
+          "title": "Ba Anh Em Trai & Truyền Thống Phái Nam Ba Thế Hệ",
+          "mainSrc": "./assets/images/brothers-mist.webp",
+          "mainAlt": "Ba anh em trai đi bộ trong sương sớm Quốc Lộ 24 Măng Đen",
+          "subSrc": "./assets/images/stop-hue.webp",
+          "subAlt": "Ông Nội, ba con trai và các cháu trai tại Huế",
+          "description": "Những người anh em ruột thịt cùng thay nhau vững vàng tay lái qua từng cung đèo miền Trung – Tây Nguyên, giữ nếp dậy sớm đón bình minh và luôn đặt sự an toàn của Bố Mẹ, vợ con lên trên hết."
+        },
+        {
+          "badge": "Hậu Phương & Mầm Xanh",
+          "title": "Ba Chị Em Dâu Đảm Đang & Đàn Cháu Nhỏ Thương Yêu",
+          "mainSrc": "./assets/images/hue-cousins.webp",
+          "mainAlt": "Các chị em dâu và đàn cháu nhỏ dưới hàng cây xanh tại Đại Nội Huế",
+          "subSrc": "./assets/images/dalat-lawn.webp",
+          "subAlt": "Đại gia đình cùng các chị em dâu và các cháu trên đồi cỏ Đà Lạt",
+          "description": "Nhờ sự chu đáo, hòa thuận của ba chị em dâu trong từng bữa ăn, điểm nghỉ mà cả đoàn lúc nào cũng êm ấm; và nhờ chuyến đi dài ngày này, các anh chị em họ càng thêm gắn bó như ruột thịt."
+        }
+      ]
+    },
+    "page8": {
+      "eyebrow": "Trang 08 · Rạp Chiếu Ký Ức Gia Đình",
+      "title": "Thước Phim Tổng Hợp 31 Khoảnh Khắc",
+      "intro": "Bật nhạc nền dịu êm và để thước phim tự động lướt nhẹ qua trọn vẹn 31 khung hình từ ngày khởi hành đến ngày về đích, hoặc lọc nhanh theo từng vùng đất cả nhà muốn xem lại.",
+      "filters": [
+        {
+          "id": "all",
+          "label": "Tất cả (31)"
+        },
+        {
+          "id": "mientrung",
+          "label": "Miền Trung (6)"
+        },
+        {
+          "id": "taynguyen",
+          "label": "Măng Đen & Tây Nguyên (10)"
+        },
+        {
+          "id": "dalat",
+          "label": "Đà Lạt (8)"
+        },
+        {
+          "id": "duongve",
+          "label": "Đường về (7)"
+        }
+      ],
+      "slideshowPhotos": [
+        {
+          "region": "mientrung",
+          "src": "./assets/images/cuatung-brothers.webp",
+          "alt": "Hai anh em đón bình minh biển Cửa Tùng",
+          "caption": "01/31 · 31/05 (06:04) — Bình minh ngày đầu tiên trên biển Cửa Tùng, Quảng Trị."
+        },
+        {
+          "region": "mientrung",
+          "src": "./assets/images/quangtri-citadel.webp",
+          "alt": "Đại gia đình trên Cầu Hoàng Diệu Quảng Trị",
+          "caption": "02/31 · 31/05 (09:07) — Đại gia đình bên hào sen Cầu Hoàng Diệu, Quảng Trị."
+        },
+        {
+          "region": "mientrung",
+          "src": "./assets/images/stop-hue.webp",
+          "alt": "Ông Nội, ba con trai và các cháu trai",
+          "caption": "03/31 · 31/05 — Ông Nội cùng ba con trai và hai cháu trai hội tụ ba thế hệ."
+        },
+        {
+          "region": "mientrung",
+          "src": "./assets/images/hue-cousins.webp",
+          "alt": "Các chị em dâu và các cháu tại Đại Nội Huế",
+          "caption": "04/31 · 31/05 (11:00) — Nụ cười dưới bóng cây xanh mát tại Kinh thành Huế."
+        },
+        {
+          "region": "mientrung",
+          "src": "./assets/images/hue-ngomon.webp",
+          "alt": "Đại gia đình trước lầu Ngọ Môn Đại Nội Huế",
+          "caption": "05/31 · 31/05 (11:03) — Đông đủ ba thế hệ trước lầu Ngọ Môn Đại Nội Huế."
+        },
+        {
+          "region": "mientrung",
+          "src": "./assets/images/hue-kydai.webp",
+          "alt": "Đại gia đình dưới chân Kỳ Đài Huế",
+          "caption": "06/31 · 31/05 (11:06) — Dưới lá cờ Tổ quốc tung bay trên Kỳ Đài Cố đô Huế."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/stop-bato.webp",
+          "alt": "Đại gia đình tại Tượng đài Khởi nghĩa Ba Tơ",
+          "caption": "07/31 · 01/06 — Dừng chân tại Tượng đài Khởi nghĩa Ba Tơ, Quảng Ngãi."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/mangden-pasy.webp",
+          "alt": "Đại gia đình trước dòng thác Pa Sỹ Măng Đen",
+          "caption": "08/31 · 01/06 (15:31) — Tiếng thác Pa Sỹ trắng xóa giữa rừng nguyên sinh Măng Đen."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/hero-family.webp",
+          "alt": "Đại gia đình đứng thành hàng ngang trên đường rừng thông",
+          "caption": "09/31 · 01/06 — Khung hình biểu tượng của đại gia đình giữa con đường rừng thông."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/mangden-fatherson.webp",
+          "alt": "Hai cha con trên Quốc Lộ 24 Măng Đen",
+          "caption": "10/31 · 01/06 (16:32) — Bố và con trai cả trên cung đường thông Quốc Lộ 24."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/mangden-table.webp",
+          "alt": "Đại gia đình quây quần bên bàn gỗ Măng Đen",
+          "caption": "11/31 · 01/06 (17:16) — Buổi chiều thảnh thơi của cả nhà dưới tán thông Măng Đen."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/brothers-mist.webp",
+          "alt": "Ba anh em trong sương sớm Quốc Lộ 24",
+          "caption": "12/31 · 02/06 (05:40) — Ba anh em trai vai kề vai trong sương mù Măng Đen."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/kontum-cathedral.webp",
+          "alt": "Đại gia đình trước Nhà Thờ Gỗ Kon Tum",
+          "caption": "13/31 · 02/06 (09:03) — Trước thánh đường Nhà Thờ Gỗ trăm năm tại Kon Tum."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/pleiku-nuclear.webp",
+          "alt": "Gia đình nhỏ 6 người bên Biển Hồ Pleiku",
+          "caption": "14/31 · 02/06 (10:26) — Gia đình nhỏ anh cả cùng bốn con bên Biển Hồ Pleiku."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/stop-pleiku.webp",
+          "alt": "Đại gia đình bên Biển Hồ Pleiku",
+          "caption": "15/31 · 02/06 (10:36) — Đại gia đình đón gió mát lành bên đôi mắt Pleiku xanh biếc."
+        },
+        {
+          "region": "taynguyen",
+          "src": "./assets/images/bmt-coffee.webp",
+          "alt": "Đại gia đình trước Bảo Tàng Thế Giới Cà Phê",
+          "caption": "16/31 · 03/06 (08:21) — Sáng nắng đẹp tại Bảo Tàng Thế Giới Cà Phê, Buôn Ma Thuột."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/parents-pine.webp",
+          "alt": "Bố Mẹ dạo bước trên bậc đá rừng thông Đà Lạt",
+          "caption": "17/31 · 04/06 (10:31) — Bố Mẹ khoan thai dạo bước dưới rừng thông Làng Cù Lần."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/parents-bridge.webp",
+          "alt": "Bố Mẹ và con trai bên cầu treo gỗ",
+          "caption": "18/31 · 04/06 (10:35) — Bên chiếc cầu treo gỗ mộc mạc giữa thung lũng Đà Lạt."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/parents-sons.webp",
+          "alt": "Bố Mẹ và ba con trai bên hồ Làng Cù Lần",
+          "caption": "19/31 · 04/06 (10:47) — Bố Mẹ tự hào đứng giữa ba người con trai trưởng thành."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/dalat-family-lake.webp",
+          "alt": "Đại gia đình bên hồ Làng Cù Lần Đà Lạt",
+          "caption": "20/31 · 04/06 (10:58) — Đại gia đình hội ngộ bên mặt hồ xanh ngọc Làng Cù Lần."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/dalat-lawn.webp",
+          "alt": "Đại gia đình trên đồi cỏ xanh Lang Biang",
+          "caption": "21/31 · 04/06 (11:01) — Đồi cỏ xanh dưới chân núi Lang Biang lưu trọn nụ cười 3 thế hệ."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/dalat-ronghouse.webp",
+          "alt": "Bắn cung trước Nhà Rông Làng Cù Lần",
+          "caption": "22/31 · 04/06 (11:32) — Niềm vui giương cung trước mái Nhà Rông Tây Nguyên."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/dalat-station.webp",
+          "alt": "Đại gia đình trước Ga Đà Lạt",
+          "caption": "23/31 · 05/06 (09:31) — Kỷ niệm rực rỡ sắc hoa trước Ga Đà Lạt cổ kính."
+        },
+        {
+          "region": "dalat",
+          "src": "./assets/images/dalat-dinh3.webp",
+          "alt": "Không gian Dinh III Bảo Đại Đà Lạt",
+          "caption": "24/31 · 05/06 (14:10) — Dấu ấn lịch sử tại Dinh III Bảo Đại, Đà Lạt."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-vinhhy.webp",
+          "alt": "Mô tô nước trên Vịnh Vĩnh Hy",
+          "caption": "25/31 · 07/06 (10:29) — Rẽ sóng giữa làn nước xanh ngọc Vịnh Vĩnh Hy."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-tuyan.webp",
+          "alt": "Gia đình tại Tuy An Đông",
+          "caption": "26/31 · 08/06 (13:19) — Tiếng cười sảng khoái bên bờ biển Tuy An Đông."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-haivan-family.webp",
+          "alt": "Gia đình nhỏ 6 người tại Hải Vân Quan",
+          "caption": "27/31 · 10/06 (09:01) — Tổ ấm nhỏ 6 thành viên trên đỉnh Hải Vân Quan."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-haivan.webp",
+          "alt": "Cha và hai con trai tại Hải Vân Quan",
+          "caption": "28/31 · 10/06 (09:10) — Hai bố con trước cổng đá Thiên hạ đệ nhất hùng quan."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-nghean.webp",
+          "alt": "Quây quần bên Bà Nội tại Quỳnh Bảng Nghệ An",
+          "caption": "29/31 · 12/06 (09:18) — Dừng chân ấm áp bên Bà Nội tại Quỳnh Bảng, Nghệ An."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-ninhbinh-boat.webp",
+          "alt": "Đi thuyền trên non nước Thung Nham Ninh Bình",
+          "caption": "30/31 · 12/06 (16:55) — Đò chiều lướt êm giữa non nước Nam Hoa Lư, Ninh Bình."
+        },
+        {
+          "region": "duongve",
+          "src": "./assets/images/return-hoalu-night.webp",
+          "alt": "Gia đình bên sông Phố Cổ Hoa Lư Ninh Bình buổi tối",
+          "caption": "31/31 · 12/06 (18:35) — Ánh đèn Phố Cổ Hoa Lư khép lại trọn vẹn hành trình 3.642 km."
+        }
+      ]
+    },
+    "page9": {
+      "eyebrow": "Trang 09 · Lời Từ Trái Tim",
+      "title": "Gửi Bố Mẹ & Toàn Thể Đại Gia Đình",
+      "keepsakeSrc": "./assets/images/parents-sons.webp",
+      "keepsakeAlt": "Bố Mẹ đứng cùng ba người con trai bên hồ Làng Cù Lần Đà Lạt",
+      "keepsakeCaption": "04/06 · Làng Cù Lần — Điều quý giá nhất đời người: Bố Mẹ khỏe mạnh đứng giữa các con.",
+      "salutation": "Kính gửi Bố Mẹ, vợ chồng hai em và tất cả các con, các cháu thương yêu,",
+      "paragraphs": [
+        "Giữa guồng quay bận rộn quanh năm của công việc và học hành, để cả đại gia đình ba thế hệ cùng thu xếp được trọn vẹn mười sáu ngày rong ruổi trên cùng một cung đường dài hơn ba nghìn sáu trăm cây số từ Hà Nội vào tới Đà Lạt thực sự là một nhân duyên và hạnh phúc lớn lao.",
+        "Đi qua mỗi vùng đất — từ nắng sớm Cửa Tùng, thâm nghiêm Đại Nội Huế, tiếng thác Pa Sỹ giữa rừng thông Măng Đen, gió lộng Biển Hồ Pleiku, nắng vàng Buôn Ma Thuột, sương se lạnh Đà Lạt cho tới sóng biếc Vĩnh Hy, đỉnh đèo Hải Vân và non nước Hoa Lư — điều đọng lại sâu nhất không chỉ là cảnh đẹp non sông, mà là hình ảnh đại gia đình mình luôn đi cùng nhau, đợi nhau và chăm sóc nhau từng chút một.",
+        "Cuốn kỷ vật điện tử 10 trang này được lưu giữ lại để bất cứ ngày nào Bố Mẹ muốn ngắm lại nụ cười con cháu, hay mai sau khi các cháu trưởng thành muốn nhìn lại mùa hè năm 2026 rực rỡ ấy, tất cả vẫn sống động và ấm áp như vừa mới hôm qua."
+      ],
+      "signature": "Thương kính,\nKiêm Thành & Gia đình",
+      "tributeIntro": "Chạm vào từng phong ấn sáp đỏ dưới đây để mở lời nhắn gửi riêng dành cho từng thế hệ trong đại gia đình:",
+      "tributeSeals": [
+        {
+          "id": "parents",
+          "buttonLabel": "✦ Phong ấn I · Kính gửi riêng Bố Mẹ",
+          "recipient": "Kính dâng Bố Mẹ — Cội nguồn của đại gia đình",
+          "message": "Chúng con cảm ơn Bố Mẹ cả một đời vất vả nuôi ba anh em khôn lớn, để hôm nay mỗi người đều có tổ ấm yên vui. Nhìn Bố Mẹ tuổi cao vẫn dẻo dai đồng hành suốt 3.642 km, mỉm cười hiền hậu bên rừng thông Đà Lạt, chúng con chỉ cầu mong Bố Mẹ luôn thật mạnh khỏe, bình an mỗi ngày — để những năm tới, ba anh em lại tiếp tục được đón Bố Mẹ lên xe khám phá thêm thật nhiều vùng đất đẹp của Tổ quốc."
+        },
+        {
+          "id": "siblings",
+          "buttonLabel": "✦ Phong ấn II · Gửi hai em trai & ba chị em dâu",
+          "recipient": "Gửi những người anh em đồng hành & những nàng dâu thảo hiền",
+          "message": "Cảm ơn hai em trai đã luôn sát cánh, vững tay lái qua bao cung đèo mưa nắng và giữ trọn sự gắn kết của anh em một nhà. Đặc biệt cảm ơn bà xã và hai em dâu đã âm thầm chuẩn bị chu đáo từ hành lý, thuốc men, bữa ăn giấc ngủ cho Ông Bà đến từng niềm vui nhỏ của các con. Chính sự nhường nhịn, hòa thuận và sẻ chia ấy là tấm gương đẹp nhất cho thế hệ sau noi theo."
+        },
+        {
+          "id": "children",
+          "buttonLabel": "✦ Phong ấn III · Gửi các con & các cháu nhỏ",
+          "recipient": "Gửi thế hệ thứ ba — Mầm xanh tương lai của gia tộc",
+          "message": "Mùa hè tháng 6/2026 sẽ là một phần tuổi thơ tuyệt đẹp mà các con mang theo suốt cuộc đời: được nắm tay Ông Bà đi dọc đất nước, được cười đùa cùng anh chị em họ từ biển xanh lên đại ngàn. Mong các con lớn lên ở bất cứ phương trời nào cũng luôn tự hào về nguồn cội, biết hiếu kính Ông Bà Bố Mẹ và luôn thương yêu, đùm bọc anh chị em trong đại gia đình như những ngày hè Xuyên Việt năm nay."
+        }
+      ]
+    },
+    "page10": {
+      "eyebrow": "Trang 10 · Lời Hẹn Tương Lai & Động Lực Lên Đường",
+      "title": "Hẹn Những Mùa Xuyên Việt Tiếp Theo",
+      "closingImageSrc": "./assets/images/dalat-station.webp",
+      "closingImageAlt": "Đại gia đình ba thế hệ rạng rỡ trước Ga Đà Lạt ngày 05/06/2026",
+      "futureWish": "Kính chúc Bố Mẹ bách niên giai lão, an khang trường thọ; chúc ba mái ấm anh em mãi thuận hòa, hưng thịnh, công việc hanh thông; chúc các con cháu chăm ngoan, bản lĩnh và giàu lòng nhân ái.",
+      "closingNote": "3.642 cây số của mùa hè 2026 không phải là điểm kết thúc, mà là cột mốc mở đầu cho truyền thống du hành gắn kết ba thế hệ của đại gia đình mình.",
+      "plannerHeading": "La Bàn Hẹn Ước — Cung Đường Tiếp Theo Của Đại Gia Đình",
+      "plannerSubheading": "Mỗi thành viên hãy chạm chọn cung đường mơ ước tiếp theo để đóng dấu lời hẹn sum vầy và tiếp thêm động lực cho cả nhà cùng giữ gìn sức khỏe, thu xếp công việc cho chuyến đi tới:",
+      "nextTrips": [
+        {
+          "id": "taybac",
+          "season": "Gợi ý I · Mùa Thu Vàng",
+          "title": "Vòng Cung Đông – Tây Bắc Mùa Lúa Chín",
+          "route": "Hà Nội → Mù Cang Chải → Sapa → Hà Giang → Thác Bản Giốc (Cao Bằng)",
+          "vision": "Đưa Bố Mẹ và các cháu ngắm ruộng bậc thang chín vàng rực rỡ giữa mây núi Tây Bắc và chạm tay vào cột cờ Lũng Cú nơi địa đầu Tổ quốc."
+        },
+        {
+          "id": "mientay",
+          "season": "Gợi ý II · Nắng Ấm Phương Nam",
+          "title": "Miền Tây Sông Nước & Đảo Ngọc Phú Quốc",
+          "route": "TP.HCM → Mỹ Tho → Cần Thơ (Chợ nổi Cái Răng) → Châu Đốc → Phú Quốc",
+          "vision": "Nối tiếp nửa phía Nam bản đồ chữ S: cả đại gia đình ngồi thuyền nghe đờn ca tài tử miệt vườn sông Hậu và đón hoàng hôn biển đảo Phú Quốc."
+        },
+        {
+          "id": "dalat-dacquy",
+          "season": "Gợi ý III · Cuối Thu Cao Nguyên",
+          "title": "Trở Lại Đà Lạt Mùa Dã Quỳ & Vịnh Nha Trang",
+          "route": "Đà Lạt mùa hoa vàng → Đèo Khánh Lê → Vịnh biển Nha Trang",
+          "vision": "Trở lại thành phố ngàn thông vào mùa hoa dã quỳ nở vàng rực lối đi và nghỉ dưỡng thảnh thơi bên bờ biển êm dịu cùng Ông Bà."
+        },
+        {
+          "id": "vinhbacbo",
+          "season": "Gợi ý IV · Kỳ Quan Ngắn Ngày",
+          "title": "Hải Trình Di Sản Vịnh Hạ Long – Cát Bà",
+          "route": "Hà Nội → Du thuyền Vịnh Hạ Long → Vịnh Lan Hạ → Đảo Cát Bà",
+          "vision": "Chuyến nghỉ dưỡng nhẹ nhàng gần Hà Nội để Bố Mẹ thong thả ngắm bình minh giữa kỳ quan thiên nhiên thế giới cùng toàn thể con cháu."
+        }
+      ]
+    }
+  }
+}
