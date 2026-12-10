@@ -71,7 +71,7 @@
     {
       "page": 8,
       "code": "08",
-      "shortTitle": "Thước Phim 88 Khoảnh Khắc",
+      "shortTitle": "Thước Phim 89 Khoảnh Khắc",
       "subtitle": "Trình chiếu tự động trọn vẹn 16 ngày hành trình"
     },
     {
@@ -107,7 +107,7 @@
           "label": "Ông Bà · Cha Mẹ · Con Cháu"
         },
         {
-          "value": "88 Khung Hình",
+          "value": "89 Khung Hình",
           "label": "Lưu giữ theo 5 chặng"
         }
       ],
@@ -519,6 +519,12 @@
           "tag": "14:10 · 05/06 · Dinh III Bảo Đại",
           "alt": "Không gian phòng làm việc lịch sử bên trong Dinh III Bảo Đại tại Đà Lạt",
           "caption": "Dinh III Bảo Đại — Ghé thăm không gian lịch sử trầm mặc trên đồi thông Xuân Hương, Đà Lạt."
+        },
+        {
+          "src": "./assets/images/xv-20260605-141100.webp",
+          "tag": "14:11 · 05/06 · Dinh III Đà Lạt",
+          "alt": "Khoảnh khắc kỷ niệm tại phòng làm việc Dinh III Bảo Đại, Đà Lạt (14:11 05/06/2026)",
+          "caption": "14:11 ngày 05/06/2026 — Khoảnh khắc kỷ niệm tại phòng làm việc Dinh III Bảo Đại, Đà Lạt."
         },
         {
           "src": "./assets/images/xv-20260605-143421.webp",
