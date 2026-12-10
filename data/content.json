@@ -71,7 +71,7 @@
     {
       "page": 8,
       "code": "08",
-      "shortTitle": "Thước Phim 85 Khoảnh Khắc",
+      "shortTitle": "Thước Phim 88 Khoảnh Khắc",
       "subtitle": "Trình chiếu tự động trọn vẹn 16 ngày hành trình"
     },
     {
@@ -107,7 +107,7 @@
           "label": "Ông Bà · Cha Mẹ · Con Cháu"
         },
         {
-          "value": "85 Khung Hình",
+          "value": "88 Khung Hình",
           "label": "Lưu giữ theo 5 chặng"
         }
       ],
@@ -509,6 +509,12 @@
           "caption": "12:22 ngày 05/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
+          "src": "./assets/images/xv-20260605-140800.webp",
+          "tag": "14:08 · 05/06 · Dinh III Đà Lạt",
+          "alt": "14:08 ngày 05/06/2026 — Khoảnh khắc kỷ niệm tại phòng làm việc Dinh III Bảo Đại, Đà Lạt.",
+          "caption": "14:08 ngày 05/06/2026 — Khoảnh khắc kỷ niệm tại phòng làm việc Dinh III Bảo Đại, Đà Lạt."
+        },
+        {
           "src": "./assets/images/dalat-dinh3.webp",
           "tag": "14:10 · 05/06 · Dinh III Bảo Đại",
           "alt": "Không gian phòng làm việc lịch sử bên trong Dinh III Bảo Đại tại Đà Lạt",
@@ -546,6 +552,12 @@
           "tag": "10:48 · 07/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (07/06/2026 lúc 10:48)",
           "caption": "10:48 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
+        },
+        {
+          "src": "./assets/images/xv-20260607-104900.webp",
+          "tag": "10:49 · 07/06 · Vịnh Vĩnh Hy",
+          "alt": "10:49 ngày 07/06/2026 — Ba bố con trên mũi tàu giữa biển xanh Vịnh Vĩnh Hy.",
+          "caption": "10:49 ngày 07/06/2026 — Ba bố con trên mũi tàu giữa biển xanh Vịnh Vĩnh Hy."
         },
         {
           "src": "./assets/images/return-tuyan.webp",
@@ -588,6 +600,12 @@
           "tag": "05:42 · 11/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (11/06/2026 lúc 05:42)",
           "caption": "05:42 ngày 11/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
+        },
+        {
+          "src": "./assets/images/xv-20260611-085400.webp",
+          "tag": "08:54 · 11/06 · Đồi cát Hoàn Lão",
+          "alt": "08:54 ngày 11/06/2026 — Gia đình nhỏ trên xe địa hình tại đồi cát Hoàn Lão, Quảng Trị.",
+          "caption": "08:54 ngày 11/06/2026 — Gia đình nhỏ trên xe địa hình tại đồi cát Hoàn Lão, Quảng Trị."
         },
         {
           "src": "./assets/images/xv-20260611-085538.webp",
