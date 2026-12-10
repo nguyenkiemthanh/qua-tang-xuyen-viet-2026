@@ -71,7 +71,7 @@
     {
       "page": 8,
       "code": "08",
-      "shortTitle": "Thước Phim 127 Khoảnh Khắc",
+      "shortTitle": "Thước Phim 125 Khoảnh Khắc",
       "subtitle": "Trình chiếu tự động trọn vẹn 16 ngày hành trình"
     },
     {
@@ -107,7 +107,7 @@
           "label": "Ông Bà · Cha Mẹ · Con Cháu"
         },
         {
-          "value": "127 Khung Hình",
+          "value": "125 Khung Hình",
           "label": "Lưu giữ theo 5 chặng"
         }
       ],
@@ -345,12 +345,6 @@
           "tag": "16:52 · 01/06 · Ba Tơ – Măng Đen",
           "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 16:52)",
           "caption": "16:52 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
-        },
-        {
-          "src": "./assets/images/xv-20260601-165302.webp",
-          "tag": "16:53 · 01/06 · Ba Tơ – Măng Đen",
-          "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 16:53)",
-          "caption": "16:53 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
         }
       ]
     },
@@ -387,12 +381,6 @@
         },
         {
           "src": "./assets/images/xv-20260602-053407.webp",
-          "tag": "05:34 · 02/06 · Tây Nguyên",
-          "alt": "Tây Nguyên (02/06/2026 lúc 05:34)",
-          "caption": "05:34 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
-        },
-        {
-          "src": "./assets/images/xv-20260602-053409.webp",
           "tag": "05:34 · 02/06 · Tây Nguyên",
           "alt": "Tây Nguyên (02/06/2026 lúc 05:34)",
           "caption": "05:34 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
