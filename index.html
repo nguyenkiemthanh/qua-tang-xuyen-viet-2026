@@ -437,10 +437,13 @@
   <!-- LIGHTBOX FOR GALLERY IMAGES -->
   <div id="media-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng lớn" hidden>
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Đóng ảnh">✕</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Ảnh trước">‹</button>
     <figure class="lightbox-figure">
       <img id="lightbox-img" src="" alt="">
       <figcaption id="lightbox-caption"></figcaption>
+      <div id="lightbox-counter" class="lightbox-counter" hidden></div>
     </figure>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Ảnh sau">›</button>
   </div>
 
   <div id="status-toast" class="status-toast" role="status" aria-live="polite" hidden></div>

@@ -1731,6 +1731,56 @@ input:focus-visible,
   font-size: 0.9em;
 }
 
+.lightbox-counter {
+  margin-top: 6px;
+  color: rgba(244, 236, 224, 0.72);
+  font-size: 0.8em;
+  letter-spacing: 0.06em;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(223, 180, 107, 0.52);
+  background: rgba(22, 15, 11, 0.78);
+  color: #ffffff;
+  font-size: 28px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.lightbox-nav:hover {
+  background: rgba(154, 96, 48, 0.92);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.lightbox-prev {
+  left: 16px;
+}
+
+.lightbox-next {
+  right: 16px;
+}
+
+@media (max-width: 640px) {
+  .lightbox-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+  .lightbox-prev { left: 8px; }
+  .lightbox-next { right: 8px; }
+}
+
 .status-toast {
   position: fixed;
   left: 50%;
