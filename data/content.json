@@ -158,6 +158,12 @@
           "caption": "06:04 sáng tại biển Cửa Tùng (Quảng Trị) — Hai anh em dậy sớm đón nắng mai ngày đầu hành trình."
         },
         {
+          "src": "./assets/images/cuatung-lighthouse.webp",
+          "tag": "08:10 · 31/05 · Hải đăng Cửa Tùng",
+          "alt": "Đại gia đình ba thế hệ đứng trước ngọn hải đăng Cửa Tùng Quảng Trị",
+          "caption": "08:10 sáng tại Quốc Lộ 9D, Cửa Tùng — Đại gia đình rạng rỡ dưới bóng ngọn hải đăng xanh trắng."
+        },
+        {
           "src": "./assets/images/quangtri-citadel.webp",
           "tag": "09:07 · 31/05 · Quảng Trị",
           "alt": "Đại gia đình trên Cầu Hoàng Diệu dẫn vào cổng thành cổ Quảng Trị",
@@ -191,16 +197,64 @@
       "storyNote": "Giữa cung đường rừng thông vắng lặng chiều 01/06 và buổi sớm 05h40 ngày 02/06, ai cũng cảm nhận nhịp sống chậm lại để nhường chỗ cho sự bình yên bên người thân.",
       "photos": [
         {
+          "src": "./assets/images/quangngai-bridge-sunrise.webp",
+          "tag": "05:37 · 01/06 · Cầu Phước Lộc",
+          "alt": "Hai anh em chụp ảnh bình minh trên cầu Phước Lộc Quảng Ngãi",
+          "caption": "05:37 sáng trên Cầu Phước Lộc (Quảng Ngãi) — Hai anh em đón ánh bình minh đầu ngày mới bên dòng sông."
+        },
+        {
           "src": "./assets/images/stop-bato.webp",
           "tag": "01/06 · Ba Tơ, Quảng Ngãi",
           "alt": "Đại gia đình chụp ảnh trên bậc thềm Tượng đài Khởi nghĩa Ba Tơ",
           "caption": "Tượng đài Khởi nghĩa Ba Tơ — Điểm dừng lịch sử ngập nắng trước khi cả đoàn vượt đèo lên cao nguyên."
         },
         {
+          "src": "./assets/images/mangden-scooter-kids.webp",
+          "tag": "13:20 · 01/06 · Măng Đen",
+          "alt": "Hai bé gái ngồi cười tươi trên chiếc xe máy vàng trước bức tường gạch ở Măng Đen",
+          "caption": "13:20 tại Măng Đen — Hai chị em tạo dáng hồn nhiên trên chiếc xe máy vàng cổ điển."
+        },
+        {
+          "src": "./assets/images/mangden-trail-family.webp",
+          "tag": "15:20 · 01/06 · Đường xuống thác",
+          "alt": "Ba bố con trên lối đi bộ rợp cây xanh dẫn xuống thác Pa Sỹ",
+          "caption": "15:20 trên lối mòn xuống thác Pa Sỹ — Ba bố con hào hứng giữa tán rừng xanh mướt."
+        },
+        {
+          "src": "./assets/images/mangden-pasy-fatherson.webp",
+          "tag": "15:22 · 01/06 · Thác Pa Sỹ",
+          "alt": "Hai bố con đứng trước dòng thác Pa Sỹ trắng xóa",
+          "caption": "15:22 trước Thác Pa Sỹ — Khoảnh khắc gắn kết của hai bố con giữa hơi nước mát lạnh."
+        },
+        {
           "src": "./assets/images/mangden-pasy.webp",
           "tag": "15:31 · 01/06 · Thác Pa Sỹ",
           "alt": "Đại gia đình quây quần trước dòng thác Pa Sỹ trắng xóa tại Măng Đen",
           "caption": "Thác Pa Sỹ (Măng Đen) — Nụ cười tươi tắn của Bà, các mẹ và đàn cháu trước dòng thác trắng xóa."
+        },
+        {
+          "src": "./assets/images/mangden-pasy-group2.webp",
+          "tag": "15:31 · 01/06 · Thác Pa Sỹ",
+          "alt": "Đại gia đình ba thế hệ chụp ảnh kỷ niệm trước thác Pa Sỹ",
+          "caption": "15:31 tại Thác Pa Sỹ — Cả đại gia đình đồng loạt giơ tay chào đầy năng lượng."
+        },
+        {
+          "src": "./assets/images/mangden-pasy-family6.webp",
+          "tag": "15:34 · 01/06 · Gia đình nhỏ",
+          "alt": "Gia đình nhỏ 6 thành viên chụp ảnh trước thác Pa Sỹ Măng Đen",
+          "caption": "15:34 tại Thác Pa Sỹ — Tổ ấm nhỏ lưu giữ khung hình trọn vẹn bên dòng thác đại ngàn."
+        },
+        {
+          "src": "./assets/images/mangden-pasy-family3.webp",
+          "tag": "15:36 · 01/06 · Thác Pa Sỹ",
+          "alt": "Gia đình 3 thành viên rạng rỡ trước thác Pa Sỹ",
+          "caption": "15:36 tại Thác Pa Sỹ — Nụ cười ấm áp của gia đình nhỏ giữa thiên nhiên Măng Đen."
+        },
+        {
+          "src": "./assets/images/mangden-pasy-parents-sons.webp",
+          "tag": "15:36 · 01/06 · Ông Bà & hai con",
+          "alt": "Ông Bà Nội cùng hai con trai đứng bên nhau trước thác Pa Sỹ",
+          "caption": "15:36 tại Thác Pa Sỹ — Ông Bà Nội bình an bên hai người con trai giữa núi rừng."
         },
         {
           "src": "./assets/images/mangden-fatherson.webp",
