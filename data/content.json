@@ -71,7 +71,7 @@
     {
       "page": 8,
       "code": "08",
-      "shortTitle": "Thước Phim 125 Khoảnh Khắc",
+      "shortTitle": "Thước Phim 99 Khoảnh Khắc",
       "subtitle": "Trình chiếu tự động trọn vẹn 16 ngày hành trình"
     },
     {
@@ -107,7 +107,7 @@
           "label": "Ông Bà · Cha Mẹ · Con Cháu"
         },
         {
-          "value": "125 Khung Hình",
+          "value": "99 Khung Hình",
           "label": "Lưu giữ theo 5 chặng"
         }
       ],
@@ -281,12 +281,6 @@
           "caption": "15:31 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
         },
         {
-          "src": "./assets/images/xv-20260601-153655.webp",
-          "tag": "15:36 · 01/06 · Ba Tơ – Măng Đen",
-          "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 15:36)",
-          "caption": "15:36 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
-        },
-        {
           "src": "./assets/images/xv-20260601-153910.webp",
           "tag": "15:39 · 01/06 · Ba Tơ – Măng Đen",
           "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 15:39)",
@@ -318,12 +312,6 @@
         },
         {
           "src": "./assets/images/xv-20260601-162844.webp",
-          "tag": "16:28 · 01/06 · Ba Tơ – Măng Đen",
-          "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 16:28)",
-          "caption": "16:28 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
-        },
-        {
-          "src": "./assets/images/xv-20260601-162846.webp",
           "tag": "16:28 · 01/06 · Ba Tơ – Măng Đen",
           "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 16:28)",
           "caption": "16:28 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
@@ -398,12 +386,6 @@
           "caption": "05:38 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
         },
         {
-          "src": "./assets/images/xv-20260602-055721.webp",
-          "tag": "05:57 · 02/06 · Tây Nguyên",
-          "alt": "Tây Nguyên (02/06/2026 lúc 05:57)",
-          "caption": "05:57 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
-        },
-        {
           "src": "./assets/images/xv-20260602-074340.webp",
           "tag": "07:43 · 02/06 · Tây Nguyên",
           "alt": "Tây Nguyên (02/06/2026 lúc 07:43)",
@@ -420,12 +402,6 @@
           "tag": "05:46 · 03/06 · Tây Nguyên",
           "alt": "Tây Nguyên (03/06/2026 lúc 05:46)",
           "caption": "05:46 ngày 03/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
-        },
-        {
-          "src": "./assets/images/xv-20260603-054711.webp",
-          "tag": "05:47 · 03/06 · Tây Nguyên",
-          "alt": "Tây Nguyên (03/06/2026 lúc 05:47)",
-          "caption": "05:47 ngày 03/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
         },
         {
           "src": "./assets/images/xv-20260603-182020.webp",
@@ -521,12 +497,6 @@
           "caption": "10:55 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
-          "src": "./assets/images/xv-20260604-105901.webp",
-          "tag": "10:59 · 04/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 10:59)",
-          "caption": "10:59 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
           "src": "./assets/images/xv-20260604-110428.webp",
           "tag": "11:04 · 04/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:04)",
@@ -545,28 +515,10 @@
           "caption": "11:14 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
-          "src": "./assets/images/xv-20260604-111414.webp",
-          "tag": "11:14 · 04/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:14)",
-          "caption": "11:14 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
           "src": "./assets/images/xv-20260604-111430.webp",
           "tag": "11:14 · 04/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:14)",
           "caption": "11:14 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
-          "src": "./assets/images/xv-20260604-111440.webp",
-          "tag": "11:14 · 04/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:14)",
-          "caption": "11:14 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
-          "src": "./assets/images/xv-20260604-111528.webp",
-          "tag": "11:15 · 04/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:15)",
-          "caption": "11:15 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
           "src": "./assets/images/xv-20260604-113512.webp",
@@ -599,12 +551,6 @@
           "caption": "15:10 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
-          "src": "./assets/images/xv-20260604-151918.webp",
-          "tag": "15:19 · 04/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 15:19)",
-          "caption": "15:19 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
           "src": "./assets/images/xv-20260604-163139.webp",
           "tag": "16:31 · 04/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 16:31)",
@@ -627,18 +573,6 @@
           "tag": "12:22 · 05/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (05/06/2026 lúc 12:22)",
           "caption": "12:22 ngày 05/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
-          "src": "./assets/images/xv-20260605-140858.webp",
-          "tag": "14:08 · 05/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (05/06/2026 lúc 14:08)",
-          "caption": "14:08 ngày 05/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
-        },
-        {
-          "src": "./assets/images/xv-20260605-141115.webp",
-          "tag": "14:11 · 05/06 · Cao Nguyên Đà Lạt",
-          "alt": "Cao Nguyên Đà Lạt (05/06/2026 lúc 14:11)",
-          "caption": "14:11 ngày 05/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
           "src": "./assets/images/xv-20260605-143421.webp",
@@ -722,24 +656,6 @@
           "caption": "10:48 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
-          "src": "./assets/images/xv-20260607-104837.webp",
-          "tag": "10:48 · 07/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (07/06/2026 lúc 10:48)",
-          "caption": "10:48 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260607-104942.webp",
-          "tag": "10:49 · 07/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (07/06/2026 lúc 10:49)",
-          "caption": "10:49 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260607-104943.webp",
-          "tag": "10:49 · 07/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (07/06/2026 lúc 10:49)",
-          "caption": "10:49 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
           "src": "./assets/images/xv-20260608-131936.webp",
           "tag": "13:19 · 08/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (08/06/2026 lúc 13:19)",
@@ -768,18 +684,6 @@
           "tag": "05:42 · 11/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (11/06/2026 lúc 05:42)",
           "caption": "05:42 ngày 11/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260611-085005.webp",
-          "tag": "08:50 · 11/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (11/06/2026 lúc 08:50)",
-          "caption": "08:50 ngày 11/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260611-085407.webp",
-          "tag": "08:54 · 11/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (11/06/2026 lúc 08:54)",
-          "caption": "08:54 ngày 11/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
           "src": "./assets/images/xv-20260611-085538.webp",
@@ -818,22 +722,10 @@
           "caption": "16:44 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
-          "src": "./assets/images/xv-20260612-164502.webp",
-          "tag": "16:45 · 12/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (12/06/2026 lúc 16:45)",
-          "caption": "16:45 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
           "src": "./assets/images/xv-20260612-182533.webp",
           "tag": "18:25 · 12/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (12/06/2026 lúc 18:25)",
           "caption": "18:25 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260612-183455.webp",
-          "tag": "18:34 · 12/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (12/06/2026 lúc 18:34)",
-          "caption": "18:34 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
           "src": "./assets/images/xv-20260613-064450.webp",
@@ -848,12 +740,6 @@
           "caption": "06:52 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
-          "src": "./assets/images/xv-20260613-065607.webp",
-          "tag": "06:56 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 06:56)",
-          "caption": "06:56 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
           "src": "./assets/images/xv-20260613-070347.webp",
           "tag": "07:03 · 13/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:03)",
@@ -864,12 +750,6 @@
           "tag": "07:10 · 13/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:10)",
           "caption": "07:10 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260613-071115.webp",
-          "tag": "07:11 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:11)",
-          "caption": "07:11 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
           "src": "./assets/images/xv-20260613-071754.webp",
@@ -890,24 +770,6 @@
           "caption": "07:24 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
-          "src": "./assets/images/xv-20260613-072516.webp",
-          "tag": "07:25 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:25)",
-          "caption": "07:25 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260613-072551.webp",
-          "tag": "07:25 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:25)",
-          "caption": "07:25 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260613-073115.webp",
-          "tag": "07:31 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:31)",
-          "caption": "07:31 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
           "src": "./assets/images/xv-20260613-075013.webp",
           "tag": "07:50 · 13/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 07:50)",
@@ -920,28 +782,10 @@
           "caption": "10:21 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
-          "src": "./assets/images/xv-20260613-102155.webp",
-          "tag": "10:21 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 10:21)",
-          "caption": "10:21 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260613-102429.webp",
-          "tag": "10:24 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 10:24)",
-          "caption": "10:24 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
           "src": "./assets/images/xv-20260613-102441.webp",
           "tag": "10:24 · 13/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 10:24)",
           "caption": "10:24 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
-        },
-        {
-          "src": "./assets/images/xv-20260613-102804.webp",
-          "tag": "10:28 · 13/06 · Biển Xanh Về Bắc",
-          "alt": "Biển Xanh Về Bắc (13/06/2026 lúc 10:28)",
-          "caption": "10:28 ngày 13/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
           "src": "./assets/images/xv-20260613-103043.webp",
