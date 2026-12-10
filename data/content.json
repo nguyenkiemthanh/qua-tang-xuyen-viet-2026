@@ -164,16 +164,16 @@
           "caption": "08:10 sáng tại Quốc Lộ 9D, Cửa Tùng — Đại gia đình rạng rỡ dưới bóng ngọn hải đăng xanh trắng."
         },
         {
-          "src": "./assets/images/quangtri-citadel.webp",
-          "tag": "09:07 · 31/05 · Quảng Trị",
-          "alt": "Đại gia đình trên Cầu Hoàng Diệu dẫn vào cổng thành cổ Quảng Trị",
-          "caption": "Cầu Hoàng Diệu (Quảng Trị) — Đại gia đình bên dòng hào sen và rặng dừa xanh mát."
-        },
-        {
           "src": "./assets/images/stop-hue.webp",
           "tag": "09:03 · 31/05 · Ba thế hệ",
           "alt": "Ông Nội cùng ba người con trai và hai cháu trai trước hào thành cổ kính",
           "caption": "Ba thế hệ phái nam trong gia đình: Ông Nội, ba người con trai và các cháu trai sát cánh bên nhau."
+        },
+        {
+          "src": "./assets/images/quangtri-citadel.webp",
+          "tag": "09:07 · 31/05 · Quảng Trị",
+          "alt": "Đại gia đình trên Cầu Hoàng Diệu dẫn vào cổng thành cổ Quảng Trị",
+          "caption": "Cầu Hoàng Diệu (Quảng Trị) — Đại gia đình bên dòng hào sen và rặng dừa xanh mát."
         },
         {
           "src": "./assets/images/hue-ngomon.webp",
@@ -239,6 +239,12 @@
           "caption": "15:31 tại Thác Pa Sỹ — Cả đại gia đình đồng loạt giơ tay chào đầy năng lượng."
         },
         {
+          "src": "./assets/images/xv-20260601-153132.webp",
+          "tag": "15:31 · 01/06 · Ba Tơ – Măng Đen",
+          "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 15:31)",
+          "caption": "15:31 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
+        },
+        {
           "src": "./assets/images/mangden-pasy-family6.webp",
           "tag": "15:34 · 01/06 · Gia đình nhỏ",
           "alt": "Gia đình nhỏ 6 thành viên chụp ảnh trước thác Pa Sỹ Măng Đen",
@@ -255,30 +261,6 @@
           "tag": "15:36 · 01/06 · Ông Bà & hai con",
           "alt": "Ông Bà Nội cùng hai con trai đứng bên nhau trước thác Pa Sỹ",
           "caption": "15:36 tại Thác Pa Sỹ — Ông Bà Nội bình an bên hai người con trai giữa núi rừng."
-        },
-        {
-          "src": "./assets/images/mangden-fatherson.webp",
-          "tag": "16:32 · 01/06 · Quốc Lộ 24",
-          "alt": "Hai cha con đứng cạnh nhau trên cung đường thông Quốc Lộ 24 Măng Đen",
-          "caption": "Quốc Lộ 24 xuyên rừng thông — Khoảnh khắc ấm áp, giản dị của Bố và con trai cả giữa đại ngàn."
-        },
-        {
-          "src": "./assets/images/mangden-table.webp",
-          "tag": "17:16 · 01/06 · Chiều Măng Đen",
-          "alt": "Đại gia đình ngồi quây quần quanh dãy bàn gỗ dưới tán thông xanh Măng Đen",
-          "caption": "Chiều muộn ở Măng Đen — Cả đại gia đình quây quần chuyện trò bên bàn gỗ dưới tán thông mát rượi."
-        },
-        {
-          "src": "./assets/images/brothers-mist.webp",
-          "tag": "05:40 · 02/06 · Sương sớm QL24",
-          "alt": "Ba anh em trai đi bộ thể dục giữa màn sương mù dày trên Quốc Lộ 24",
-          "caption": "05:40 sáng trên Quốc Lộ 24 — Ba anh em trai giữ thói quen dậy sớm dạo bộ giữa làn sương mù Măng Đen."
-        },
-        {
-          "src": "./assets/images/xv-20260601-153132.webp",
-          "tag": "15:31 · 01/06 · Ba Tơ – Măng Đen",
-          "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 15:31)",
-          "caption": "15:31 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
         },
         {
           "src": "./assets/images/xv-20260601-153910.webp",
@@ -323,6 +305,12 @@
           "caption": "16:30 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
         },
         {
+          "src": "./assets/images/mangden-fatherson.webp",
+          "tag": "16:32 · 01/06 · Quốc Lộ 24",
+          "alt": "Hai cha con đứng cạnh nhau trên cung đường thông Quốc Lộ 24 Măng Đen",
+          "caption": "Quốc Lộ 24 xuyên rừng thông — Khoảnh khắc ấm áp, giản dị của Bố và con trai cả giữa đại ngàn."
+        },
+        {
           "src": "./assets/images/xv-20260601-163223.webp",
           "tag": "16:32 · 01/06 · Ba Tơ – Măng Đen",
           "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 16:32)",
@@ -333,6 +321,36 @@
           "tag": "16:52 · 01/06 · Ba Tơ – Măng Đen",
           "alt": "Ba Tơ – Măng Đen (01/06/2026 lúc 16:52)",
           "caption": "16:52 ngày 01/06/2026 — Khoảnh khắc sum vầy giữa núi rừng Ba Tơ và đại ngàn Măng Đen."
+        },
+        {
+          "src": "./assets/images/mangden-table.webp",
+          "tag": "17:16 · 01/06 · Chiều Măng Đen",
+          "alt": "Đại gia đình ngồi quây quần quanh dãy bàn gỗ dưới tán thông xanh Măng Đen",
+          "caption": "Chiều muộn ở Măng Đen — Cả đại gia đình quây quần chuyện trò bên bàn gỗ dưới tán thông mát rượi."
+        },
+        {
+          "src": "./assets/images/xv-20260602-053407.webp",
+          "tag": "05:34 · 02/06 · Sương sớm QL24",
+          "alt": "Tây Nguyên (02/06/2026 lúc 05:34)",
+          "caption": "05:34 ngày 02/06/2026 — Sương sớm trên cung đường Quốc Lộ 24, Măng Đen trước khi rời cao nguyên."
+        },
+        {
+          "src": "./assets/images/xv-20260602-053430.webp",
+          "tag": "05:34 · 02/06 · Sương sớm QL24",
+          "alt": "Tây Nguyên (02/06/2026 lúc 05:34)",
+          "caption": "05:34 ngày 02/06/2026 — Sương sớm trên cung đường Quốc Lộ 24, Măng Đen trước khi rời cao nguyên."
+        },
+        {
+          "src": "./assets/images/xv-20260602-053856.webp",
+          "tag": "05:38 · 02/06 · Sương sớm QL24",
+          "alt": "Tây Nguyên (02/06/2026 lúc 05:38)",
+          "caption": "05:38 ngày 02/06/2026 — Sương sớm trên cung đường Quốc Lộ 24, Măng Đen trước khi rời cao nguyên."
+        },
+        {
+          "src": "./assets/images/brothers-mist.webp",
+          "tag": "05:40 · 02/06 · Sương sớm QL24",
+          "alt": "Ba anh em trai đi bộ thể dục giữa màn sương mù dày trên Quốc Lộ 24",
+          "caption": "05:40 sáng trên Quốc Lộ 24 — Ba anh em trai giữ thói quen dậy sớm dạo bộ giữa làn sương mù Măng Đen."
         }
       ]
     },
@@ -344,52 +362,16 @@
       "storyNote": "Mỗi điểm dừng là một bài học sống động về thiên nhiên và văn hóa Việt Nam mà đàn cháu nhỏ được tận mắt khám phá cùng Ông Bà và bố mẹ.",
       "photos": [
         {
-          "src": "./assets/images/kontum-cathedral.webp",
-          "tag": "09:03 · 02/06 · Nhà Thờ Gỗ Kon Tum",
-          "alt": "Đại gia đình đứng trên bậc thềm trước mặt tiền Nhà Thờ Gỗ Kon Tum cổ kính",
-          "caption": "Nhà Thờ Chính Tòa (Nhà Thờ Gỗ) Kon Tum — Đại gia đình trước kiệt tác kiến trúc gỗ hơn trăm năm tuổi."
-        },
-        {
-          "src": "./assets/images/stop-pleiku.webp",
-          "tag": "10:36 · 02/06 · Biển Hồ Pleiku",
-          "alt": "Đại gia đình ba thế hệ đứng bên lan can đá trước mặt nước Biển Hồ Pleiku",
-          "caption": "Biển Hồ Pleiku (Gia Lai) — Đại gia đình đón gió cao nguyên bên mặt hồ miệng núi lửa mênh mông."
-        },
-        {
-          "src": "./assets/images/pleiku-nuclear.webp",
-          "tag": "10:26 · 02/06 · Tổ ấm nhỏ",
-          "alt": "Gia đình nhỏ 6 người của anh Thành và chị Minh Trang cùng bốn con bên Biển Hồ Pleiku",
-          "caption": "Bên Biển Hồ Pleiku — Tổ ấm nhỏ 6 thành viên của anh cả giữa nắng gió trong lành phố núi."
-        },
-        {
-          "src": "./assets/images/bmt-coffee.webp",
-          "tag": "08:21 · 03/06 · Buôn Ma Thuột",
-          "alt": "Đại gia đình trước mái vòm kiến trúc nhà dài Bảo Tàng Thế Giới Cà Phê",
-          "caption": "Bảo Tàng Thế Giới Cà Phê (Buôn Ma Thuột) — Sáng nắng vàng rực rỡ trên thủ phủ cà phê Đắk Lắk."
-        },
-        {
-          "src": "./assets/images/xv-20260602-053407.webp",
-          "tag": "05:34 · 02/06 · Tây Nguyên",
-          "alt": "Tây Nguyên (02/06/2026 lúc 05:34)",
-          "caption": "05:34 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
-        },
-        {
-          "src": "./assets/images/xv-20260602-053430.webp",
-          "tag": "05:34 · 02/06 · Tây Nguyên",
-          "alt": "Tây Nguyên (02/06/2026 lúc 05:34)",
-          "caption": "05:34 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
-        },
-        {
-          "src": "./assets/images/xv-20260602-053856.webp",
-          "tag": "05:38 · 02/06 · Tây Nguyên",
-          "alt": "Tây Nguyên (02/06/2026 lúc 05:38)",
-          "caption": "05:38 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
-        },
-        {
           "src": "./assets/images/xv-20260602-074340.webp",
           "tag": "07:43 · 02/06 · Tây Nguyên",
           "alt": "Tây Nguyên (02/06/2026 lúc 07:43)",
           "caption": "07:43 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
+        },
+        {
+          "src": "./assets/images/kontum-cathedral.webp",
+          "tag": "09:03 · 02/06 · Nhà Thờ Gỗ Kon Tum",
+          "alt": "Đại gia đình đứng trên bậc thềm trước mặt tiền Nhà Thờ Gỗ Kon Tum cổ kính",
+          "caption": "Nhà Thờ Chính Tòa (Nhà Thờ Gỗ) Kon Tum — Đại gia đình trước kiệt tác kiến trúc gỗ hơn trăm năm tuổi."
         },
         {
           "src": "./assets/images/xv-20260602-090440.webp",
@@ -398,10 +380,28 @@
           "caption": "09:04 ngày 02/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
         },
         {
+          "src": "./assets/images/pleiku-nuclear.webp",
+          "tag": "10:26 · 02/06 · Tổ ấm nhỏ",
+          "alt": "Gia đình nhỏ 6 người của anh Thành và chị Minh Trang cùng bốn con bên Biển Hồ Pleiku",
+          "caption": "Bên Biển Hồ Pleiku — Tổ ấm nhỏ 6 thành viên của anh cả giữa nắng gió trong lành phố núi."
+        },
+        {
+          "src": "./assets/images/stop-pleiku.webp",
+          "tag": "10:36 · 02/06 · Biển Hồ Pleiku",
+          "alt": "Đại gia đình ba thế hệ đứng bên lan can đá trước mặt nước Biển Hồ Pleiku",
+          "caption": "Biển Hồ Pleiku (Gia Lai) — Đại gia đình đón gió cao nguyên bên mặt hồ miệng núi lửa mênh mông."
+        },
+        {
           "src": "./assets/images/xv-20260603-054627.webp",
           "tag": "05:46 · 03/06 · Tây Nguyên",
           "alt": "Tây Nguyên (03/06/2026 lúc 05:46)",
           "caption": "05:46 ngày 03/06/2026 — Hành trình qua Kon Tum, Biển Hồ Pleiku và Buôn Ma Thuột."
+        },
+        {
+          "src": "./assets/images/bmt-coffee.webp",
+          "tag": "08:21 · 03/06 · Buôn Ma Thuột",
+          "alt": "Đại gia đình trước mái vòm kiến trúc nhà dài Bảo Tàng Thế Giới Cà Phê",
+          "caption": "Bảo Tàng Thế Giới Cà Phê (Buôn Ma Thuột) — Sáng nắng vàng rực rỡ trên thủ phủ cà phê Đắk Lắk."
         },
         {
           "src": "./assets/images/xv-20260603-182020.webp",
@@ -431,46 +431,16 @@
       ],
       "photos": [
         {
-          "src": "./assets/images/parents-bridge.webp",
-          "tag": "10:35 · 04/06 · Cầu treo gỗ",
-          "alt": "Bố Mẹ và con trai cả trước nhịp cầu treo gỗ tại Làng Cù Lần",
-          "caption": "Trước nhịp cầu treo gỗ Làng Cù Lần — Nụ cười hiền hậu của Bố Mẹ trong buổi sáng se lạnh."
-        },
-        {
-          "src": "./assets/images/dalat-family-lake.webp",
-          "tag": "10:58 · 04/06 · Hồ Làng Cù Lần",
-          "alt": "Đại gia đình 16 người đông đủ bên mặt hồ xanh Làng Cù Lần Đà Lạt",
-          "caption": "Bên mặt hồ ngọc bích Làng Cù Lần — Khung hình sum họp ấm áp của cả đại gia đình."
-        },
-        {
-          "src": "./assets/images/dalat-lawn.webp",
-          "tag": "11:01 · 04/06 · Thảm cỏ Lang Biang",
-          "alt": "Đại gia đình ba thế hệ đứng trên đồi cỏ xanh trước những nếp nhà gỗ Làng Cù Lần",
-          "caption": "Đồi cỏ xanh dưới chân Lang Biang — Ba thế hệ hội tụ rạng rỡ giữa khung cảnh thung lũng thơ mộng."
-        },
-        {
-          "src": "./assets/images/dalat-ronghouse.webp",
-          "tag": "11:32 · 04/06 · Nhà Rông Tây Nguyên",
-          "alt": "Các thành viên và các cháu trải nghiệm bắn cung trước nhà rông Làng Cù Lần",
-          "caption": "Sân Nhà Rông Làng Cù Lần — Các bố và đàn cháu hào hứng thử tài giương cung giữa núi rừng."
-        },
-        {
-          "src": "./assets/images/dalat-station.webp",
-          "tag": "09:31 · 05/06 · Ga Đà Lạt",
-          "alt": "Đại gia đình ba thế hệ trước ba mái nhọn cổ kính của Ga Đà Lạt",
-          "caption": "Ga Đà Lạt cổ kính — Biểu tượng kiến trúc hơn 90 năm tuổi lưu dấu nụ cười đại gia đình."
-        },
-        {
-          "src": "./assets/images/dalat-dinh3.webp",
-          "tag": "14:10 · 05/06 · Dinh III Bảo Đại",
-          "alt": "Không gian phòng làm việc lịch sử bên trong Dinh III Bảo Đại tại Đà Lạt",
-          "caption": "Dinh III Bảo Đại — Ghé thăm không gian lịch sử trầm mặc trên đồi thông Xuân Hương, Đà Lạt."
-        },
-        {
           "src": "./assets/images/xv-20260604-103441.webp",
           "tag": "10:34 · 04/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 10:34)",
           "caption": "10:34 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
+        },
+        {
+          "src": "./assets/images/parents-bridge.webp",
+          "tag": "10:35 · 04/06 · Cầu treo gỗ",
+          "alt": "Bố Mẹ và con trai cả trước nhịp cầu treo gỗ tại Làng Cù Lần",
+          "caption": "Trước nhịp cầu treo gỗ Làng Cù Lần — Nụ cười hiền hậu của Bố Mẹ trong buổi sáng se lạnh."
         },
         {
           "src": "./assets/images/xv-20260604-104201.webp",
@@ -497,6 +467,18 @@
           "caption": "10:55 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
+          "src": "./assets/images/dalat-family-lake.webp",
+          "tag": "10:58 · 04/06 · Hồ Làng Cù Lần",
+          "alt": "Đại gia đình 16 người đông đủ bên mặt hồ xanh Làng Cù Lần Đà Lạt",
+          "caption": "Bên mặt hồ ngọc bích Làng Cù Lần — Khung hình sum họp ấm áp của cả đại gia đình."
+        },
+        {
+          "src": "./assets/images/dalat-lawn.webp",
+          "tag": "11:01 · 04/06 · Thảm cỏ Lang Biang",
+          "alt": "Đại gia đình ba thế hệ đứng trên đồi cỏ xanh trước những nếp nhà gỗ Làng Cù Lần",
+          "caption": "Đồi cỏ xanh dưới chân Lang Biang — Ba thế hệ hội tụ rạng rỡ giữa khung cảnh thung lũng thơ mộng."
+        },
+        {
           "src": "./assets/images/xv-20260604-110428.webp",
           "tag": "11:04 · 04/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:04)",
@@ -519,6 +501,12 @@
           "tag": "11:14 · 04/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (04/06/2026 lúc 11:14)",
           "caption": "11:14 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
+        },
+        {
+          "src": "./assets/images/dalat-ronghouse.webp",
+          "tag": "11:32 · 04/06 · Nhà Rông Tây Nguyên",
+          "alt": "Các thành viên và các cháu trải nghiệm bắn cung trước nhà rông Làng Cù Lần",
+          "caption": "Sân Nhà Rông Làng Cù Lần — Các bố và đàn cháu hào hứng thử tài giương cung giữa núi rừng."
         },
         {
           "src": "./assets/images/xv-20260604-113512.webp",
@@ -557,6 +545,12 @@
           "caption": "16:31 ngày 04/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
+          "src": "./assets/images/dalat-station.webp",
+          "tag": "09:31 · 05/06 · Ga Đà Lạt",
+          "alt": "Đại gia đình ba thế hệ trước ba mái nhọn cổ kính của Ga Đà Lạt",
+          "caption": "Ga Đà Lạt cổ kính — Biểu tượng kiến trúc hơn 90 năm tuổi lưu dấu nụ cười đại gia đình."
+        },
+        {
           "src": "./assets/images/xv-20260605-093253.webp",
           "tag": "09:32 · 05/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (05/06/2026 lúc 09:32)",
@@ -575,6 +569,12 @@
           "caption": "12:22 ngày 05/06/2026 — Những khung hình ấm áp của đại gia đình tại thành phố ngàn hoa Đà Lạt."
         },
         {
+          "src": "./assets/images/dalat-dinh3.webp",
+          "tag": "14:10 · 05/06 · Dinh III Bảo Đại",
+          "alt": "Không gian phòng làm việc lịch sử bên trong Dinh III Bảo Đại tại Đà Lạt",
+          "caption": "Dinh III Bảo Đại — Ghé thăm không gian lịch sử trầm mặc trên đồi thông Xuân Hương, Đà Lạt."
+        },
+        {
           "src": "./assets/images/xv-20260605-143421.webp",
           "tag": "14:34 · 05/06 · Cao Nguyên Đà Lạt",
           "alt": "Cao Nguyên Đà Lạt (05/06/2026 lúc 14:34)",
@@ -590,52 +590,16 @@
       "storyNote": "Đồng hồ xe chạm mốc 185.953 km khi về tới Hà Nội — khép lại 3.642 km không chỉ bằng những con số, mà bằng cảm giác bình an và gắn bó sâu sắc hơn bao giờ hết.",
       "photos": [
         {
-          "src": "./assets/images/return-vinhhy.webp",
-          "tag": "10:29 · 07/06 · Vịnh Vĩnh Hy",
-          "alt": "Hai bố con lướt mô tô nước trên mặt biển xanh biếc Vịnh Vĩnh Hy",
-          "caption": "Vịnh Vĩnh Hy (Ninh Thuận) — Trải nghiệm cưỡi sóng sảng khoái giữa một trong bốn vịnh biển đẹp nhất Việt Nam."
-        },
-        {
-          "src": "./assets/images/return-tuyan.webp",
-          "tag": "13:19 · 08/06 · Tuy An Đông",
-          "alt": "Các anh em và các chị em dâu cười tươi bên hiên biển Tuy An Đông",
-          "caption": "Tuy An Đông — Phút nghỉ trưa rộn rã tiếng cười trên cung đường duyên hải Nam Trung Bộ."
-        },
-        {
-          "src": "./assets/images/return-haivan-family.webp",
-          "tag": "09:01 · 10/06 · Hải Vân Quan",
-          "alt": "Gia đình nhỏ 6 người của anh Thành trước cổng đá Hải Vân Quan",
-          "caption": "Đỉnh Hải Vân Quan — Gia đình nhỏ 6 thành viên dang tay đón gió trước Thiên hạ đệ nhất hùng quan."
-        },
-        {
-          "src": "./assets/images/return-haivan.webp",
-          "tag": "09:10 · 10/06 · Đèo Hải Vân",
-          "alt": "Hai bố con đứng trước bức tường đá cổ Hải Vân Quan",
-          "caption": "Cổng thành đá Hải Vân Quan — Dấu ấn của cha và hai con trai trên đỉnh đèo nối hai miền."
-        },
-        {
-          "src": "./assets/images/return-nghean.webp",
-          "tag": "09:18 · 12/06 · Quỳnh Bảng, Nghệ An",
-          "alt": "Bà Nội cùng các con và các cháu trong khuôn viên xanh mát tại Quỳnh Bảng Nghệ An",
-          "caption": "Quỳnh Bảng (Nghệ An) — Quây quần ấm áp bên Bà Nội trên chặng đường tiến về miền Bắc."
-        },
-        {
-          "src": "./assets/images/return-ninhbinh-boat.webp",
-          "tag": "16:55 · 12/06 · Non nước Hoa Lư",
-          "alt": "Mũi thuyền lướt nhẹ trên mặt hồ xanh phẳng lặng dưới chân núi đá vôi Thung Nham Ninh Bình",
-          "caption": "Thung Nham, Nam Hoa Lư (Ninh Bình) — Chuyến đò chiều êm ả giữa non xanh nước biếc cố đô."
-        },
-        {
-          "src": "./assets/images/return-hoalu-night.webp",
-          "tag": "18:35 · 12/06 · Phố Cổ Hoa Lư",
-          "alt": "Gia đình nhỏ 6 người bên dòng sông lung linh ánh đèn lồng Phố Cổ Hoa Lư Ninh Bình",
-          "caption": "Phố Cổ Hoa Lư khi lên đèn — Nụ cười viên mãn khép lại chặng cuối trước ngày trở về Hà Nội."
-        },
-        {
           "src": "./assets/images/xv-20260607-073550.webp",
           "tag": "07:35 · 07/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (07/06/2026 lúc 07:35)",
           "caption": "07:35 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
+        },
+        {
+          "src": "./assets/images/return-vinhhy.webp",
+          "tag": "10:29 · 07/06 · Vịnh Vĩnh Hy",
+          "alt": "Hai bố con lướt mô tô nước trên mặt biển xanh biếc Vịnh Vĩnh Hy",
+          "caption": "Vịnh Vĩnh Hy (Ninh Thuận) — Trải nghiệm cưỡi sóng sảng khoái giữa một trong bốn vịnh biển đẹp nhất Việt Nam."
         },
         {
           "src": "./assets/images/xv-20260607-102909.webp",
@@ -656,6 +620,12 @@
           "caption": "10:48 ngày 07/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
+          "src": "./assets/images/return-tuyan.webp",
+          "tag": "13:19 · 08/06 · Tuy An Đông",
+          "alt": "Các anh em và các chị em dâu cười tươi bên hiên biển Tuy An Đông",
+          "caption": "Tuy An Đông — Phút nghỉ trưa rộn rã tiếng cười trên cung đường duyên hải Nam Trung Bộ."
+        },
+        {
           "src": "./assets/images/xv-20260608-131936.webp",
           "tag": "13:19 · 08/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (08/06/2026 lúc 13:19)",
@@ -668,10 +638,22 @@
           "caption": "07:30 ngày 10/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
+          "src": "./assets/images/return-haivan-family.webp",
+          "tag": "09:01 · 10/06 · Hải Vân Quan",
+          "alt": "Gia đình nhỏ 6 người của anh Thành trước cổng đá Hải Vân Quan",
+          "caption": "Đỉnh Hải Vân Quan — Gia đình nhỏ 6 thành viên dang tay đón gió trước Thiên hạ đệ nhất hùng quan."
+        },
+        {
           "src": "./assets/images/xv-20260610-090207.webp",
           "tag": "09:02 · 10/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (10/06/2026 lúc 09:02)",
           "caption": "09:02 ngày 10/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
+        },
+        {
+          "src": "./assets/images/return-haivan.webp",
+          "tag": "09:10 · 10/06 · Đèo Hải Vân",
+          "alt": "Hai bố con đứng trước bức tường đá cổ Hải Vân Quan",
+          "caption": "Cổng thành đá Hải Vân Quan — Dấu ấn của cha và hai con trai trên đỉnh đèo nối hai miền."
         },
         {
           "src": "./assets/images/xv-20260610-092009.webp",
@@ -698,6 +680,12 @@
           "caption": "09:15 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
+          "src": "./assets/images/return-nghean.webp",
+          "tag": "09:18 · 12/06 · Quỳnh Bảng, Nghệ An",
+          "alt": "Bà Nội cùng các con và các cháu trong khuôn viên xanh mát tại Quỳnh Bảng Nghệ An",
+          "caption": "Quỳnh Bảng (Nghệ An) — Quây quần ấm áp bên Bà Nội trên chặng đường tiến về miền Bắc."
+        },
+        {
           "src": "./assets/images/xv-20260612-155629.webp",
           "tag": "15:56 · 12/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (12/06/2026 lúc 15:56)",
@@ -722,10 +710,22 @@
           "caption": "16:44 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
         },
         {
+          "src": "./assets/images/return-ninhbinh-boat.webp",
+          "tag": "16:55 · 12/06 · Non nước Hoa Lư",
+          "alt": "Mũi thuyền lướt nhẹ trên mặt hồ xanh phẳng lặng dưới chân núi đá vôi Thung Nham Ninh Bình",
+          "caption": "Thung Nham, Nam Hoa Lư (Ninh Bình) — Chuyến đò chiều êm ả giữa non xanh nước biếc cố đô."
+        },
+        {
           "src": "./assets/images/xv-20260612-182533.webp",
           "tag": "18:25 · 12/06 · Biển Xanh Về Bắc",
           "alt": "Biển Xanh Về Bắc (12/06/2026 lúc 18:25)",
           "caption": "18:25 ngày 12/06/2026 — Đường về qua Vĩnh Hy, Tuy An, đèo Hải Vân, Nghệ An và Ninh Bình."
+        },
+        {
+          "src": "./assets/images/return-hoalu-night.webp",
+          "tag": "18:35 · 12/06 · Phố Cổ Hoa Lư",
+          "alt": "Gia đình nhỏ 6 người bên dòng sông lung linh ánh đèn lồng Phố Cổ Hoa Lư Ninh Bình",
+          "caption": "Phố Cổ Hoa Lư khi lên đèn — Nụ cười viên mãn khép lại chặng cuối trước ngày trở về Hà Nội."
         },
         {
           "src": "./assets/images/xv-20260613-064450.webp",
